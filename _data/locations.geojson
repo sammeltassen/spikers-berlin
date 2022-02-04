@@ -255,6 +255,74 @@
           52.51597276535076
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "09a",
+        "title": "Die Königsbrücke"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.412595391273499,
+          52.52085286832389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "09b",
+        "title": "Die Artillerie- und Ingenieur-Schule"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.381728529930115,
+          52.516952093701605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "10a",
+        "title": "Das Königliche Schauspielhaus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.391937017440794,
+          52.51346884995661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "10b",
+        "title": "Das Potsdamer Thor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.37712049484253,
+          52.50948906110841
+        ]
+      }
     }
   ]
 }
