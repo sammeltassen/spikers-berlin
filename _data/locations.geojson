@@ -1,0 +1,260 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "01a",
+        "title": "Die St. Marien-Kirche"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.406952023506165,
+          52.5206504935563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "01b",
+        "title": "Die St. Nikolai-Kirche"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.40757966041565,
+          52.51680193143802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "02a",
+        "title": "Die neue Friedrichs-Werdersche Kirche"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.397698402404785,
+          52.5159009470793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "02b",
+        "title": "Die breite Strasse"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4040230512619,
+          52.51541453842383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "03a",
+        "title": "Der Äussere Hof des K. Schlosses"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.401346206665037,
+          52.51701411709549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "03b",
+        "title": "Das Königl. Kammergericht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.395123481750488,
+          52.50221415962297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "04b",
+        "title": "Die Königswache und das Zeughaus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.395780622959137,
+          52.51793792886158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "05a",
+        "title": "Die Wendeltreppe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.401845097541809,
+          52.517719218996994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "05b",
+        "title": "Die neue deutsche Kirche"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.39281141757965,
+          52.51265267981689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "06a",
+        "title": "Das Brandenburger Thor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.377667665481567,
+          52.5163090038785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "06b",
+        "title": "Die lange Brücke"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.40404987335205,
+          52.51713489924289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "07a",
+        "title": "Die Gas-Erleuchtungs-Anstalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.402681946754456,
+          52.497478949462966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "07b",
+        "title": "Palais Sr. K. H. Des Prinzen Carl von Preussen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.383708000183105,
+          52.512342531189184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "08a",
+        "title": "Der neue Packhof"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.395944237709045,
+          52.521035657635316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "08b",
+        "title": "Die Stechbahn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.40107262134552,
+          52.51597276535076
+        ]
+      }
+    }
+  ]
+}
