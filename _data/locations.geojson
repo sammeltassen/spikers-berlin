@@ -323,6 +323,23 @@
           52.50948906110841
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "11a",
+        "title": "Das Königliche Palais"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.396990299224852,
+          52.517203451124786
+        ]
+      }
     }
   ]
 }
