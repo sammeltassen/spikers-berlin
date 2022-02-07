@@ -340,6 +340,40 @@
           52.517203451124786
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "11b",
+        "title": "Der innere Schlosshof"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.402258157730103,
+          52.51740584177108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "12a",
+        "title": "Das Königl. Münzgebäude"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.398674726486204,
+          52.51522193216602
+        ]
+      }
     }
   ]
 }
