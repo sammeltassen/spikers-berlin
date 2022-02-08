@@ -374,6 +374,23 @@
           52.51522193216602
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "12b",
+        "title": "Das Museum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.398733735084534,
+          52.519449282198686
+        ]
+      }
     }
   ]
 }
