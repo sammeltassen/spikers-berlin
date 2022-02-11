@@ -391,6 +391,23 @@
           52.519449282198686
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "marker-color": "#7e7e7e",
+        "marker-size": "medium",
+        "marker-symbol": "",
+        "id": "13a",
+        "title": "Die Domkirche"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.401035070419312,
+          52.51890415642775
+        ]
+      }
     }
   ]
 }
