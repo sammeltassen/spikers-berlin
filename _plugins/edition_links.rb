@@ -12,7 +12,7 @@ module SpikerEdition
       (site.posts.docs + site.pages + entities).each do |page|
         next unless page.data["source_canvases"] || page.data["entity_type"]
         relations = page.data.values_at("contributor", "artist", "engraver", "engraving_director", "printer",
-                                        "original_architect", "located_in", "commissioned_by")
+                                        "original_architect", "located_in", "commissioned_by", "refers_to")
         targets = [page.content, *page.data["subjects"], *relations].compact
         targets.join("\n").scan(LINK).map(&:first).uniq.each do |key|
           entity = index.fetch(key) { raise "Unknown wikilink [[#{key}]] in #{page.path}" }

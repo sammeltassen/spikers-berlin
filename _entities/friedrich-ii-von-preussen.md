@@ -1,5 +1,9 @@
 ---
 title: Friedrich II. von Preussen
+wikidata: Q33550
+gnd: '118535749'
+birth_year: 1712
+death_year: 1786
 entity_type: Person
 aliases:
 - Friedrich

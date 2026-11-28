@@ -1,6 +1,9 @@
 ---
 title: George Gropius
 gnd: '116866209'
+wikidata: Q94792351
+birth_year: 1802
+death_year: 1842
 entity_type: Person
 aliases:
 - George

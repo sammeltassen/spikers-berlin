@@ -1,8 +1,8 @@
 ---
-title: c. Oertzen
+title: v. Oertzen
 entity_type: Person
 register: 4
 attested_at: https://digital.zlb.de/viewer/api/v2/records/15818591/pages/26/canvas/
 ---
 
-c. Oertzen, General-Major in Schwedt.
+v. Oertzen, General-Major in Schwedt.

@@ -1,7 +1,11 @@
 ---
 layout: page
 ---
-<p>{{ page.entity_type | escape }}{% if page.gnd %} · <a href="https://d-nb.info/gnd/{{ page.gnd }}">GND {{ page.gnd }}</a>{% endif %}{% if page.berlin_monument_id %} · <a href="https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr={{ page.berlin_monument_id }}">Berliner Denkmaldatenbank {{ page.berlin_monument_id }}</a>{% endif %}</p>
+<p>{{ page.entity_type | escape }}{% if page.birth_year %} · geboren {{ page.birth_year }}{% endif %}{% if page.death_year %} · gestorben {{ page.death_year }}{% endif %}
+  {% if page.wikidata %} · <a href="https://www.wikidata.org/wiki/{{ page.wikidata | escape }}">Wikidata {{ page.wikidata | escape }}</a>{% endif %}
+  {% if page.gnd %} · <a href="https://d-nb.info/gnd/{{ page.gnd | escape }}">GND {{ page.gnd | escape }}</a>{% endif %}
+  {% if page.berlin_monument_id %} · <a href="https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr={{ page.berlin_monument_id }}">Berliner Denkmaldatenbank {{ page.berlin_monument_id | escape }}</a>{% endif %}</p>
+{% if page.refers_to %}<p>Identifizierte Person · {{ page.refers_to | edition_links }}</p>{% endif %}
 {% if page.located_in %}<p>Ort · {{ page.located_in | edition_links }}</p>{% endif %}
 {% if page.original_architect %}<p>Ursprünglicher Entwurf · {{ page.original_architect | edition_links }}</p>{% endif %}
 {% if page.commissioned_by %}<p>Bauherr · {{ page.commissioned_by | edition_links }}</p>{% endif %}

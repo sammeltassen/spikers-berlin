@@ -1,6 +1,9 @@
 ---
 title: Samuel Heinrich Spiker
 gnd: '117491055'
+wikidata: Q15454372
+birth_year: 1786
+death_year: 1858
 entity_type: Person
 ---
 

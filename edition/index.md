@@ -3,6 +3,7 @@ layout: page
 title: Inhalt
 lang: de
 permalink: /edition/
+transcription_status: collated
 source_canvases:
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/297/canvas/
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/298/canvas/
@@ -13,7 +14,7 @@ source_canvases:
 
 | | Pag. |
 | --- | ---: |
-| Atelier der Gebr. *Gropius* | [59](/18a/) |
+| Atelier der Gebr. *[[gebrueder-gropius|Gropius]]* | [59](/18a/) |
 | Artillerie- und Ingenieur-Schule | [27](/09b/) |
 | Bank | [53](/16a/) |
 | Bauschule | [119](/38a/) |
@@ -76,11 +77,11 @@ source_canvases:
 | Granitschale vor dem Museum | [93](/28b/) |
 | Packhofsgebäude, die neuen | [24](/08a/) |
 | Palais S. M. **des Königs** | [31](/11a/) |
-| » S. K. H. des Prinzen *Wilhelm* | [162](/52a/) |
-| » S. K. H. des Prinzen *Carl* | [22](/07b/) |
-| » S. K. H. des Prinzen *Albrecht* | [43](/14a/) · [95](/29a/) |
-| » Sr. Durchl. des Fürsten *Radziwill* | [98](/30b/) |
-| » des Grafen *von Redern* | [83](/25a/) |
+| » S. K. H. des Prinzen *[[wilhelm-von-preussen-sohn-friedrich-wilhelms-iii|Wilhelm]]* | [162](/52a/) |
+| » S. K. H. des Prinzen *[[karl-von-preussen|Carl]]* | [22](/07b/) |
+| » S. K. H. des Prinzen *[[albrecht-von-preussen-prinz|Albrecht]]* | [43](/14a/) · [95](/29a/) |
+| » Sr. Durchl. des Fürsten *[[anton-radziwill|Radziwill]]* | [98](/30b/) |
+| » des Grafen *[[friedrich-wilhelm-von-redern|von Redern]]* | [83](/25a/) |
 | Postgebäude, der vordere Hof | [71](/21b/) |
 | Rathhaus, das Berlinische | [89](/27b/) |
 | » das Cölnische | [91](/27a/) |
@@ -89,8 +90,8 @@ source_canvases:
 | der innere Hof in demselben | [32](/11b/) |
 | die Wendeltreppe in demselben | [16](/05a/) |
 | Sing-Akademie | [69](/21a/) |
-| Statue des Fürsten *Blücher* | [123](/39b/) |
-| » » » *Leopold* v. Anhalt-Dessau | [125](/39a/) |
+| Statue des Fürsten *[[gebhard-leberecht-von-bluecher|Blücher]]* | [123](/39b/) |
+| » » » *[[leopold-von-anhalt-dessau|Leopold]]* v. Anhalt-Dessau | [125](/39a/) |
 | Stechbahn | [25](/08b/) |
 | Sternwarte, die alte | [86](/26a/) |
 | -- die neue | [121](/38b/) |
@@ -139,7 +140,7 @@ source_canvases:
 | Schloss, das Königliche | [102](/31b/) |
 | Mausoleum | [100](/31a/) |
 | Schauspielhaus | [115](/36b/) |
-| Muskow’s Cafféegarten | [115](/36a/) |
+| **[[muskow|Muskow’s]]** Cafféegarten | [115](/36a/) |
 
 ### Potsdam.
 
@@ -170,7 +171,7 @@ source_canvases:
 
 | | Pag. |
 | --- | ---: |
-| Palais des Prinzen *Wilhelm* K. H. auf dem Babertsberge | [144](/46a/) |
+| Palais des Prinzen *[[wilhelm-von-preussen-sohn-friedrich-wilhelms-iii|Wilhelm]]* K. H. auf dem Babertsberge | [144](/46a/) |
 
 | | Pag. |
 | --- | ---: |

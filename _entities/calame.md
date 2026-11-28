@@ -1,4 +1,6 @@
 ---
-title: Calame
-entity_type: Person
+title: Brüder Calamé
+entity_type: Personengruppe
+aliases:
+- Calamé
 ---

@@ -1,4 +1,4 @@
 ---
-title: Astralowe
+title: Ystralowe
 entity_type: Person
 ---

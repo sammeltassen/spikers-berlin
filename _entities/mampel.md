@@ -1,4 +1,4 @@
 ---
-title: Mampel
+title: Hampel
 entity_type: Person
 ---

@@ -5,4 +5,4 @@ register: 2
 attested_at: https://digital.zlb.de/viewer/api/v2/records/15818591/pages/15/canvas/
 ---
 
-Bugge, G. A., Braucigner.
+Bugge, G. A., Braueigner.

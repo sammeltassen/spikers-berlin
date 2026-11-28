@@ -1,8 +1,8 @@
 ---
-title: Kannegiefser, G. D.
+title: Kannegiesser, G. D.
 entity_type: Person
 register: 2
 attested_at: https://digital.zlb.de/viewer/api/v2/records/15818591/pages/16/canvas/
 ---
 
-Kannegiefser, G. D., Kaufmann.
+Kannegiesser, G. D., Kaufmann.

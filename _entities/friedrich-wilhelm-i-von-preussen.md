@@ -1,5 +1,9 @@
 ---
 title: Friedrich Wilhelm I. von Preussen
+wikidata: Q105013
+gnd: '118535978'
+birth_year: 1688
+death_year: 1740
 entity_type: Person
 aliases:
 - Fr. Wilhelm I.
