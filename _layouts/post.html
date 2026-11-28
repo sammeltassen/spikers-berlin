@@ -14,7 +14,10 @@ layout: default
     {% if page.image %}
       <div class="post__img">
         <div>
-          <figure><img class="absolute-bg" src="{{ page.image }}"></figure>
+          <figure>
+            <img class="absolute-bg" src="{{ page.image | relative_url }}" alt="{{ page.plate_caption | default: page.title | escape }}">
+            {% if page.plate_caption %}<figcaption lang="de">{{ page.plate_caption | escape }}</figcaption>{% endif %}
+          </figure>
         </div>
       </div>
     {% endif %}
@@ -23,6 +26,7 @@ layout: default
       <div class="grid">
         <div id="markdown" itemprop="articleBody">
           {{content}}
+          {% include edition-source.html %}
         </div>
 
         {% include share.html %}

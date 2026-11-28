@@ -61,6 +61,17 @@ autopages:
 
 # Build settings
 markdown: kramdown
+collections:
+  entities:
+    output: true
+    permalink: /entities/:name/
+defaults:
+  - scope:
+      path: ""
+      type: entities
+    values:
+      layout: entity
+      lang: de
 plugins:
   - jekyll-paginate-v2
   - jekyll-sitemap

@@ -1,0 +1,10 @@
+---
+title: Neue Wache
+located_in: '[[berlin]]'
+original_architect: '[[karl-friedrich-schinkel]]'
+commissioned_by: '[[friedrich-wilhelm-iii-von-preussen]]'
+berlin_monument_id: '09095950'
+entity_type: Bauwerk
+aliases:
+- Königswache
+---

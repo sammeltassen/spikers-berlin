@@ -1,0 +1,12 @@
+---
+title: Königliches Opernhaus Berlin
+located_in: '[[berlin]]'
+original_architect: '[[georg-wenzeslaus-von-knobelsdorff]]'
+commissioned_by: '[[friedrich-ii-von-preussen]]'
+berlin_monument_id: '09095952'
+entity_type: Bauwerk
+aliases:
+- Opernhaus
+- Opernhause
+- Opernhauses
+---
