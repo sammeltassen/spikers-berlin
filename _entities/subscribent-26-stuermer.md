@@ -5,4 +5,4 @@ register: 4
 attested_at: https://digital.zlb.de/viewer/api/v2/records/15818591/pages/26/canvas/
 ---
 
-Stürmer, Kammergerichts-Kanzellist. T'.
+Stürmer, Kammergerichts-Kanzellist.

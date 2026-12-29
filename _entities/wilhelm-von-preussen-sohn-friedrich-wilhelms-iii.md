@@ -1,5 +1,6 @@
 ---
 title: Wilhelm I.
+title_en: "William I"
 entity_type: Person
 aliases:
 - Wilhelm

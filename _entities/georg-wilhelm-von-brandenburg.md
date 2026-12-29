@@ -1,5 +1,6 @@
 ---
 title: Georg Wilhelm von Brandenburg
+title_en: "George William of Brandenburg"
 wikidata: Q166675
 gnd: '102116156'
 birth_year: 1595

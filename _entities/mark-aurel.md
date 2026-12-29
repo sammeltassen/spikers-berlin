@@ -1,5 +1,6 @@
 ---
 title: Mark Aurel
+title_en: "Marcus Aurelius"
 wikidata: Q1430
 gnd: '118577468'
 birth_year: 121

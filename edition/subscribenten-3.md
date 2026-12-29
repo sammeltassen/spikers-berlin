@@ -37,7 +37,7 @@ transcription_status: collated
 - [[subscribent-19-bibliothek-des-joachimthalschen-gymnasiums|Bibliothek des Joachimthalschen Gymnasiums]].
 - [[subscribent-19-bibliothek-des-koenigl-statistischen-buereaus|Bibliothek des Königl. statistischen Büreaus]].
 - [[subscribent-19-bibliothek-des-koenigl-cadettencorps|Bibliothek des Königl. Cadettencorps]].
-- Hr. *[[subscribent-19-bischoff-kammergerichts-referendarius|Bischoff:]]* [[subscribent-19-bischoff-kammergerichts-referendarius|Kammergerichts-Referendarius]].
+- Hr. *[[subscribent-19-bischoff-kammergerichts-referendarius|Bischoff]]*, [[subscribent-19-bischoff-kammergerichts-referendarius|Kammergerichts-Referendarius]].
 - – *[[subscribent-19-v-bischoffswerder|v. Bischoffswerder]]*, in [[potsdam|Potsdam]].
 - – *[[subscribent-19-v-bismark-b|v. Bismark, B.]]*, Lieutenant.
 - – *[[subscribent-19-v-le-blanc-souville|v. Le]] [[subscribent-19-v-le-blanc-souville|Blanc]]*[[subscribent-19-v-le-blanc-souville|-Souville]], Lieut. in [[potsdam|Potsdam]].
@@ -151,6 +151,9 @@ transcription_status: collated
 - – *[[subscribent-20-grunow-115|Grunow]]*, Kanzellist.
 - – *[[subscribent-20-guessefeldt-f-w|Güssefeldt, F.]] [[subscribent-20-guessefeldt-f-w|W]]*., Kaufmann.
 - – *[[subscribent-20-gumprecht-th|Gumprecht, Th.]]*, Kaufmann.
+
+#### H.
+
 - Hr. *[[subscribent-20-haack|Haack]], Carl*, Destillateur.
 - – *[[subscribent-20-haase|Haase]]*, Stadtrath.
 - – [[subscribent-20-v-haeseler|v.]] *[[subscribent-20-v-haeseler|Haeseler]]*, Graf, in [[potsdam|Potsdam]].
@@ -173,14 +176,14 @@ transcription_status: collated
 - – *[[subscribent-21-hendrikss|Hendriksz]]*, Studiosus.
 - – *[[subscribent-21-henning|Henning]]*, Buchhändler in Gotha.
 - – *[[subscribent-21-henning-139|Henning]]*, Buchhändler in Neisse.
-- – *[[subscribent-21-henock-l-m|Henock, L. M.]]*, Gutsbesitzer in Gleissen.
+- – *[[subscribent-21-henock-l-m|Henoch, L. M.]]*, Gutsbesitzer in Gleissen.
 - – *[[subscribent-21-henoch|Henoch]], Heinr.*
 - – *[[subscribent-21-hentsschel-c-f|Hentzschel, C. F.]]*, Arzt.
 - *[[subscribent-21-v-herberstein|v. Herberstein]]*, Gräfin, geborne Landgräfin *v. Fürstenberg*, in Brünn.
 - Hr. *[[subscribent-21-herbig|Herbig]]*, Professor.
 - – *[[subscribent-21-hermbstaedt-geh-rath|Hermbstaedt]]*, [[subscribent-21-hermbstaedt-geh-rath|Geh. Rath.]]
 - – *[[subscribent-21-hergfeldt-j-j|Herrfeldt, J. J.]]*, Studiosus.
-- Mad. *[[subscribent-21-herz|Herz]], Sara* geb. *Itzig-*
+- Mad. *[[subscribent-21-herz|Herz]], Sara* geb. *Itzig.*
 - Hr. *[[subscribent-21-v-heyking|v. Heyking]]*, Baron *Theod.*, aus Curland.
 - – *[[subscribent-21-hey|Hey]]*, Geh. Ober-Finanzrath.
 - – *[[subscribent-21-v-heyl|v. Heyl]]*, Major in [[potsdam|Potsdam]].
@@ -202,6 +205,9 @@ transcription_status: collated
 - Hr. *[[subscribent-21-hummel|Hummel, J. E.]]*, Professor.
 - – *[[subscribent-21-huot-f|Huot, F.]]*, Kaufmann.
 - – *[[subscribent-21-hueter|Hüter]], Louis*, Kaufmann.
+
+#### J.
+
 - Hr. *[[subscribent-21-jachmann|Jachmann]]*, Land-Baumeister.
 - – *[[subscribent-21-jacob-dr|Jacob]]*, [[subscribent-21-jacob-dr|Dr.]]
 - – *[[subscribent-21-jacoby|Jacoby]]*, Justiz-Commissarius.
@@ -337,8 +343,7 @@ transcription_status: collated
 - Hr. *[[subscribent-23-neigebauer|Neigebauer]]*, Rektor in Tarnowitz.
 - – *[[subscribent-23-neumann-h-f|Neumann, H. F.]]*, Kaufmann.
 - – *[[subscribent-23-nickel-c-j|Nickel, C. J.]]*, in Brandenburg.
-- Frau [[subscribent-23-graefin-v-nimptsch|Gräfin]] *[[subscribent-23-graefin-v-nimptsch|v. Nimptsch]]*, geb. Gräfin *v. Zierotin*, Excellenz, Oberhofmeisterin weiland
-- [[subscribent-23-i-k-h-der-erzherzogin-henriette|I. K. H. der Erzherzogin Henriette]], in Brünn.
+- Frau [[subscribent-23-graefin-v-nimptsch|Gräfin]] *[[subscribent-23-graefin-v-nimptsch|v. Nimptsch]]*, geb. Gräfin *v. Zierotin*, Excellenz, Oberhofmeisterin weiland [[subscribent-23-i-k-h-der-erzherzogin-henriette|I. K. H. der Erzherzogin Henriette]], in Brünn.
 
 #### P.
 
@@ -356,7 +361,7 @@ transcription_status: collated
 - – *[[subscribent-23-pfeiffer|Pfeiffer]]*, Secretair u. Rendant.
 - – *[[subscribent-23-philippi-ferd|Philippi, Ferd.]]*
 - – *[[subscribent-23-piesenack-f|Piesenack, F.]]*, Handlungsdiener.
-- – *[[subscribent-23-p-lesser|P'lesser]]*, Stadtgerichts-Auscultator.
+- – *[[subscribent-23-p-lesser|Plesser]]*, Stadtgerichts-Auscultator.
 - – *[[subscribent-23-v-plettenberg|v. Plettenberg]]*, Freiherr, Lieut. i. [[potsdam|Potsdam]].
 - – *[[subscribent-23-v-podewills|v. Podewills]]*, Major.
 - Hr. *[[subscribent-23-possart-w|Possart]]*, *[[subscribent-23-possart-w|W]]*., in Stettin.

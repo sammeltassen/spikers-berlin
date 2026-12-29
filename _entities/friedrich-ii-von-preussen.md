@@ -1,5 +1,6 @@
 ---
 title: Friedrich II. von Preussen
+title_en: "Frederick II of Prussia"
 wikidata: Q33550
 gnd: '118535749'
 birth_year: 1712

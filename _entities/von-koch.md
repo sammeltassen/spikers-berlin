@@ -1,4 +1,4 @@
 ---
-title: von Koch
+title: Koch
 entity_type: Person
 ---

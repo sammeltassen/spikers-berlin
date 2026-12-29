@@ -38,10 +38,10 @@ transcription_status: collated
 - – *[[subscribent-15-bellermann|Bellermann]]*, Consistorialrath u. Director.
 - – *[[subscribent-15-berduscheck|Berduscheck]]*, Prediger.
 - – *[[subscribent-15-v-berg-w|v. Berg]]*, *[[subscribent-15-v-berg-w|W]]*., in Crossen.
-- *[[subscribent-15-v-bernuth|v. Bernuth]]*, Geh. Ober-Finanzrath.
-- *[[subscribent-15-v-bernuth-23|v. Bernuth]]*, Wegebaumeister.
+- – *[[subscribent-15-v-bernuth|v. Bernuth]]*, Geh. Ober-Finanzrath.
+- – *[[subscribent-15-v-bernuth-23|v. Bernuth]]*, Wegebaumeister.
 - – *[[subscribent-15-berend-b-s|Berend]]*, [[subscribent-15-berend-b-s|B. S.]], Kaufmann.
-- *[[subscribent-15-beyerhaus|Beyerhaus]]*, Graveur.
+- – *[[subscribent-15-beyerhaus|Beyerhaus]]*, Graveur.
 - – *[[subscribent-15-bielfeld-m|Bielfeld, M.]]*, Banquier.
 - Hr. *[[subscribent-15-blefs|Bless]]*, Capitain u. Adjudant in Cosel.
 - – *[[subscribent-15-block|Block]]*, Capit. u. Ingenieur v. Platz in Cosel.
@@ -76,7 +76,7 @@ transcription_status: collated
 #### D.
 
 - Hr. *[[subscribent-16-dahleke-l-g|Dahleke, L. G.]]*, in Breslau.
-- – [[subscribent-16-deets|Deetz]], Ober-Bürgermeister.
+- – *[[subscribent-16-deets|Deetz]]*, Ober-Bürgermeister.
 - – *[[subscribent-16-doeltz|Döltz]]*, Conducteur.
 - – *[[subscribent-16-dorn|Dorn]]*, Fabriken-Comm. Rath.
 - – *[[subscribent-16-dotti|Dotti]], Joh. Baptist.*
@@ -121,13 +121,13 @@ transcription_status: collated
 - – [[subscribent-16-v-d-groeben|v. d.]] *[[subscribent-16-v-d-groeben|Groeben]]*, Graf, Lieutenant.
 - – *[[carl-gropius|Gropius]], Carl*, Königl. Theater-Inspector.
 - Hr. *[[subscribent-16-gropius-ferd|Gropius, Ferd.]]*, Kaufmann.
-- *[[subscribent-16-gruener|Grüner]]*, Bürgermeister in Cosel.
+- – *[[subscribent-16-gruener|Grüner]]*, Bürgermeister in Cosel.
 - *[[subscribent-16-guenthersche-buchhandlung-in-glogau|Günthersche]]* [[subscribent-16-guenthersche-buchhandlung-in-glogau|Buchhandlung in Glogau]].
 
 #### H.
 
 - Hr. *[[subscribent-16-haack-sen|Haack]]* [[subscribent-16-haack-sen|sen.]], Postwagen-Entrepreneur.
-- – [[subscribent-16-hahnkse|Hahnke]], Hauptmann im Cadetten-Corps.
+- – *[[subscribent-16-hahnkse|Hahnke]]*, Hauptmann im Cadetten-Corps.
 - – *[[subscribent-16-hanko|Hanko]]*, Kaufmann in Crossen.
 - – *[[subscribent-16-hartmann-w|Hartmann]]*, [[subscribent-16-hartmann-w|W.]]
 - – *[[subscribent-16-heil|Heil]]*, Grossherzogl. Hessisch. Ober-Bereiter in Darmstadt.
@@ -135,7 +135,7 @@ transcription_status: collated
 - – *[[subscribent-16-heintse-l|Heintze, L.]]*, Maler in Breslau.
 - – *[[subscribent-16-hekel|Hekel]]*, Hauptamts-Assistent in Stettin.
 - – *[[subscribent-16-hellming|Hellming]]*, Apotheker.
-- – [[subscribent-16-hengstmann|Hengstmann]], Kaufmann.
+- – *[[subscribent-16-hengstmann|Hengstmann]]*, Kaufmann.
 - – *[[subscribent-16-henkel-h|Henkel, H.]]*, Apotheker.
 - – *[[subscribent-16-henke|Henke]]*, Kaufmann in [[potsdam|Potsdam]].
 - – *[[subscribent-16-herrmann-j-e|Herrmann, J. E.]]*, in Breslau.
@@ -159,7 +159,7 @@ transcription_status: collated
 
 - Hr. *[[subscribent-16-jelbke|Jelbke]]*, Stadtgerichts-Director in Breslau,
 - – *[[subscribent-16-jouanne-b|Jouanne, B.]]*, Kaufmann.
-- – *[[subscribent-16-douin-c-d|douin, C. D.]]*, Seidenfärber.
+- – *[[subscribent-16-douin-c-d|Jouin, C. D.]]*, Seidenfärber.
 - [[subscribent-16-hrn-jordan-gebr|Hrn.]] *[[subscribent-16-hrn-jordan-gebr|Jordan]]*, [[subscribent-16-hrn-jordan-gebr|Gebr.]], Hof-Juweliere.
 
 #### K.
@@ -221,6 +221,9 @@ transcription_status: collated
 
 - Hr. *[[subscribent-17-nicolai-a|Nicolai]]*, *[[subscribent-17-nicolai-a|A]]*., Kaufmann.
 - – *[[subscribent-17-nuglisch|Nuglisch]]*, Kaufmann.
+
+#### O.
+
 - [[subscribent-17-fraeulein-wilhelmine-opitz|Fräulein]] *[[subscribent-17-fraeulein-wilhelmine-opitz|Wilhelmine Opitz]]* in Neusalz.
 
 #### P.
@@ -277,7 +280,7 @@ transcription_status: collated
 - – *[[subscribent-18-schroeder-s-g|Schroeder]]*, [[subscribent-18-schroeder-s-g|S.]] *[[subscribent-18-schroeder-s-g|G.]]*, Buchhalter.
 - – *[[subscribent-18-schulze-j-b|Schulze, J. B.]]*, Buchhalter b. d. Seehandl.
 - – *[[subscribent-18-schulze|Schulze]]*, Küster der Oberkirche in Frankfurt a. d. O.
-- – [[subscribent-18-schulse|Schulze]], Justiz-Commiss. u. Ober-Landesgerichts-Assessor in Breslau.
+- – *[[subscribent-18-schulse|Schulze]]*, Justiz-Commiss. u. Ober-Landesgerichts-Assessor in Breslau.
 - – *[[subscribent-18-schulze-220|Schulze]]*, Associé der Herren **Dubendorff** & **Schulze** in Stettin.
 - – *[[subscribent-18-schuster-h|Schuster, H.]]*, Kaufmann.
 - – *[[subscribent-18-schwendy-c-f|Schwendy, C. F.]]*, Seidenfärber.
@@ -321,10 +324,13 @@ transcription_status: collated
 - – *[[subscribent-18-v-an|v. Walluzeck]]*, Gutsbesitzer in Kostenthal bei Cosel.
 - – *[[subscribent-18-weidle-fr|Weidle, Fr.]]*, Kaufmann.
 - – *[[subscribent-18-wigand|Wigand]]*, Professor.
-- – *[[subscribent-18-wuecke-c-f|Wücke]]*, *[[subscribent-18-wuecke-c-f|C. F.]]*, Kaufmann.
+- – *[[subscribent-18-wuecke-c-f|Wilcke]]*, *[[subscribent-18-wuecke-c-f|C. F.]]*, Kaufmann.
 - – *[[subscribent-18-willmanns|Willmanns]]*, Kaufmann.
 - – *[[subscribent-18-winckler-e|Winckler, E.]]*, Schleuse bei Cosel
 - *[[subscribent-18-winckelmann-soehne|Winckelmann]]* [[subscribent-18-winckelmann-soehne|& Söhne]], Inhaber eines lith. Instituts.
+
+#### Z.
+
 - Hr. *[[subscribent-18-v-zanken|v. Zanken]]*, Lieutenant.
 - – *[[subscribent-18-zahn|Zahn]]*, Apotheker.
 - – *[[subscribent-18-zellermann-l|Zellermann, L.]]*, Buchhalter.

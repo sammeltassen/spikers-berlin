@@ -1,0 +1,54 @@
+de:
+  source: Editionsnachweis
+  heading: Überschrift im Druck
+  subjects: Bildgegenstand
+  author: Text
+  artist: Bildvorlage
+  engraving: Stich
+  director: Leitung
+  printer: Druck
+  pages: Druckseiten
+  facsimile: ZLB-Faksimile
+  plate: Bildtafel
+  born: geboren
+  died: gestorben
+  monuments: Berliner Denkmaldatenbank
+  identified: Identifizierte Person
+  location: Ort
+  design: Ursprünglicher Entwurf
+  patron: Bauherr
+  register: Verzeichniss
+  variants: Namensformen im Text
+  mentions: Fundstellen
+en:
+  source: Sources
+  heading: Printed heading in translation
+  subjects: Subject
+  author: Text
+  artist: Drawing
+  engraving: Engraving
+  director: Direction
+  printer: Printing
+  pages: Printed pages
+  facsimile: ZLB facsimile
+  plate: Plate
+  born: born
+  died: died
+  monuments: Berlin Monument Database
+  identified: Identified as
+  location: Location
+  design: Original design
+  patron: Commissioned by
+  register: List of subscribers
+  variants: Name forms in the German text
+  mentions: References
+  types:
+    Begriff: Term
+    Bauwerk: Structure
+    Ort: Place
+    Mythologische Figur: Mythological figure
+    Werk: Work
+    Sammlung: Collection
+    Personengruppe: Group
+    Familie: Family
+    Signatur: Signature

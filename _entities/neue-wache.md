@@ -1,5 +1,6 @@
 ---
 title: Neue Wache
+title_en: "New Guardhouse"
 located_in: '[[berlin]]'
 original_architect: '[[karl-friedrich-schinkel]]'
 commissioned_by: '[[friedrich-wilhelm-iii-von-preussen]]'

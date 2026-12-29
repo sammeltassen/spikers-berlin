@@ -1,5 +1,6 @@
 ---
 title: Wilhelm von Krauseneck
+description_en: "Described in the account of the observatory as Chief of the General Staff of the army."
 entity_type: Person
 wikidata: Q76041
 gnd: 11640034X

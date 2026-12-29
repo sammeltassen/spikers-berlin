@@ -1,5 +1,6 @@
 ---
 title: George Gropius
+description_en: "Publisher of the views and signatory of the dedication dated 1 October 1832."
 gnd: '116866209'
 wikidata: Q94792351
 birth_year: 1802

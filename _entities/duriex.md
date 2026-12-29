@@ -1,6 +1,6 @@
 ---
-title: Duriex
+title: Duriez
 entity_type: Person
 aliases:
-- Duriex’s
+- Duriez’s
 ---

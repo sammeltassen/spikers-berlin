@@ -1,7 +1,12 @@
 <nav>
   <ul class="header__list">
     <li><a href="{{ '/' | prepend: site.baseurl }}">Locations</a></li>
-    <li><a href="{{ '/edition/' | relative_url }}">Contents</a></li>
+    {% if page.lang == 'en' and page.de_url %}
+      <li><a href="{{ '/en/edition/' | relative_url }}">Contents</a></li>
+    {% else %}
+      <li><a href="{{ '/edition/' | relative_url }}">Contents</a></li>
+      {% unless page.de_url %}<li><a href="{{ '/en/edition/' | relative_url }}" hreflang="en">English</a></li>{% endunless %}
+    {% endif %}
     <li><a href="{{ '/essay' | prepend: site.baseurl }}">Essay</a></li>
     <li><a href="{{ '/about' | prepend: site.baseurl }}">About</a></li>
   </ul>

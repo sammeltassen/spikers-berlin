@@ -30,6 +30,12 @@
 
 <link rel="stylesheet" href="{{ '/assets/css/app.min.css' | prepend: site.baseurl }}">
 
+<link rel="stylesheet" href="{{ '/assets/css/edition.css' | relative_url }}">
+{% if page.de_url %}
+<link rel="alternate" hreflang="de" href="{{ page.de_url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ page.en_url | absolute_url }}">
+{% endif %}
+
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | prepend: site.baseurl }}">
 <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.baseurl }}">
 

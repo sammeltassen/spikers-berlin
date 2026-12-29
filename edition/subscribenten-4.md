@@ -59,10 +59,10 @@ Da der Verfasser der historisch-topographischen Erläuterungen zu diesem Werke, 
 
 #### G.
 
-- Hr. *[[subscribent-25-gasil|Gasil]], Franz*, Buchhändler in Brünn.
+- Hr. *[[subscribent-25-gasil|Gastl]], Franz*, Buchhändler in Brünn.
 - – *[[subscribent-25-geiseler|Geiseler]]*, Controlleur d. ritterschaftl. Privat-Bank in Stettin.
 - – *[[subscribent-25-gensichen|Gensichen]]*, Stadt-Syndikus in Frankf.a. d.O.
-- – *[[subscribent-25-gelpke-f-w|Gelpke, F.]]* [[subscribent-25-gelpke-f-w|W.]], Kaufmann.
+- – *[[subscribent-25-gelpke-f-w|Gelpke, F.]] [[subscribent-25-gelpke-f-w|W.]]*, Kaufmann.
 - – *[[subscribent-25-graeff-w|Gräff]]*, *[[subscribent-25-graeff-w|W]]*., in Leipzig.
 - – *[[subscribent-25-v-gruenberg|v. Grünberg]]*, Kammerherr in Wesmar bei Merseburg.
 
@@ -71,7 +71,7 @@ Da der Verfasser der historisch-topographischen Erläuterungen zu diesem Werke, 
 - Hr. *[[subscribent-25-haack-aug|Haack]]*, *[[subscribent-25-haack-aug|Aug]]*., in Stettin.
 - – *[[subscribent-25-haenel-ed|Haenel, Ed.]]*, Königl. Hofbuchdrucker in Magdeburg.
 - – *[[subscribent-25-hartmann|Hartmann]]*, Tuchfabrikant.
-- – [[subscribent-25-hasslock|Hassloch]], Buchhändler in Wiesbaden.
+- – *[[subscribent-25-hasslock|Hassloch]]*, Buchhändler in Wiesbaden.
 
 #### J.
 
@@ -83,13 +83,13 @@ Da der Verfasser der historisch-topographischen Erläuterungen zu diesem Werke, 
 #### K.
 
 - Hr. *[[subscribent-25-kade-a|Kade]]*, *[[subscribent-25-kade-a|A]]*.
-- *[[subscribent-25-v-kamecke|v. Kamecke]]*, General-Major u. Commandr. der 3. Landw. Brigade.
+- – *[[subscribent-25-v-kamecke|v. Kamecke]]*, General-Major u. Commandr. der 3. Landw. Brigade.
 - – *[[subscribent-25-kirchhoff|Kirchhoff]]*.
 - – *[[subscribent-25-koch-dr|Koch]]*, [[subscribent-25-koch-dr|Dr.]], Consistorial-Rath in Stettin.
 - – *[[subscribent-25-krub|Krub]]*, Zimmermeister in [[potsdam|Potsdam]].
 - – *[[subscribent-25-kuehne|Kühne]]*, Ing. Hauptm. u. G. B. Direct. in Stettin.
 - – *[[subscribent-25-kupsch-h|Kupsch, H.]]*, Kaufmann.
-- – [[subscribent-25-v-kretschmann|v. Kretschmann]], Stadtger. Assessor in Stettin.
+- – *[[subscribent-25-v-kretschmann|v. Kretschmann]]*, Stadtger. Assessor in Stettin.
 - – *[[subscribent-25-krull-th|Krull, Th.]]*, Kunsthändler in Magdeburg.
 
 #### L.
@@ -123,6 +123,9 @@ Da der Verfasser der historisch-topographischen Erläuterungen zu diesem Werke, 
 #### N.
 
 - Hr. *[[subscribent-26-v-natzmer|v. Natzmer]]*, Lieutenant in [[potsdam|Potsdam]].
+
+#### O.
+
 - Hr. *[[subscribent-26-c-oertzen|v. Oertzen]]*, General-Major in Schwedt.
 
 #### P.
@@ -163,7 +166,10 @@ Da der Verfasser der historisch-topographischen Erläuterungen zu diesem Werke, 
 - – *[[subscribent-26-smith-w-h|Smith, W. H. J.]]*, in Boston.
 - – *[[subscribent-26-v-stuckardt-ii|v. Stuckardt II.]]*, Lieutenant.
 - – *[[subscribent-26-stroemer-a|Strömer]]*, *[[subscribent-26-stroemer-a|A]]*., in Stettin.
-- – *[[subscribent-26-stuermer|Stürmer]]*, Kammergerichts-Kanzellist. T'.
+- – *[[subscribent-26-stuermer|Stürmer]]*, Kammergerichts-Kanzellist.
+
+#### T.
+
 - Hr. *[[subscribent-26-v-tellau|v. Tettau]]*.
 - – *[[subscribent-26-tuepffer|Töpffer]]* in Stettin.
 - – *[[subscribent-26-v-treskow|v. Treskow]]*, Lieut. im Garde Cürass. Regt.
@@ -178,7 +184,7 @@ Da der Verfasser der historisch-topographischen Erläuterungen zu diesem Werke, 
 - – *[[subscribent-26-wettstein|Wettstein]]*, Intendantur-Rath in Stettin.
 - – *[[subscribent-26-wilde-w-h-f|Wilde]]*, *[[subscribent-26-wilde-w-h-f|W]]*. *[[subscribent-26-wilde-w-h-f|H. F.]]*, Kaufmann.
 - – *[[subscribent-26-wilm-h-j|Wilm, H. J.]]*, Hof-Juwelier.
-- – [[subscribent-26-wilsnach|Wilsnach]], Ob. Lotterie-Einnehmer in Stettin.
+- – *[[subscribent-26-wilsnach|Wilsnach]]*, Ob. Lotterie-Einnehmer in Stettin.
 - – *[[subscribent-26-winckelsesser|Winckelsesser]]*, Stadtrath in Stettin.
 - – *[[subscribent-26-winter-a-w|Winter]]*, *[[subscribent-26-winter-a-w|A]]*. *[[subscribent-26-winter-a-w|W]]*., Gymnasiast in Stettin.
 - – *[[subscribent-26-v-wolff|v. Wolff]]*, Hauptm. i. 2. Inf. Regt., in Stettin.

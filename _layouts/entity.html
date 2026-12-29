@@ -1,23 +1,24 @@
 ---
 layout: page
 ---
-<p>{{ page.entity_type | escape }}{% if page.birth_year %} · geboren {{ page.birth_year }}{% endif %}{% if page.death_year %} · gestorben {{ page.death_year }}{% endif %}
+{% assign labels = site.data.edition_labels[page.lang] %}
+<p>{{ labels.types[page.entity_type] | default: page.entity_type | escape }}{% if page.birth_year %} · {{ labels.born }} {{ page.birth_year }}{% endif %}{% if page.death_year %} · {{ labels.died }} {{ page.death_year }}{% endif %}
   {% if page.wikidata %} · <a href="https://www.wikidata.org/wiki/{{ page.wikidata | escape }}">Wikidata {{ page.wikidata | escape }}</a>{% endif %}
   {% if page.gnd %} · <a href="https://d-nb.info/gnd/{{ page.gnd | escape }}">GND {{ page.gnd | escape }}</a>{% endif %}
-  {% if page.berlin_monument_id %} · <a href="https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr={{ page.berlin_monument_id }}">Berliner Denkmaldatenbank {{ page.berlin_monument_id | escape }}</a>{% endif %}</p>
-{% if page.refers_to %}<p>Identifizierte Person · {{ page.refers_to | edition_links }}</p>{% endif %}
-{% if page.located_in %}<p>Ort · {{ page.located_in | edition_links }}</p>{% endif %}
-{% if page.original_architect %}<p>Ursprünglicher Entwurf · {{ page.original_architect | edition_links }}</p>{% endif %}
-{% if page.commissioned_by %}<p>Bauherr · {{ page.commissioned_by | edition_links }}</p>{% endif %}
+  {% if page.berlin_monument_id %} · <a href="https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr={{ page.berlin_monument_id }}">{{ labels.monuments }} {{ page.berlin_monument_id | escape }}</a>{% endif %}</p>
+{% if page.refers_to %}<p>{{ labels.identified }} · {{ page.refers_to | edition_links }}</p>{% endif %}
+{% if page.located_in %}<p>{{ labels.location }} · {{ page.located_in | edition_links }}</p>{% endif %}
+{% if page.original_architect %}<p>{{ labels.design }} · {{ page.original_architect | edition_links }}</p>{% endif %}
+{% if page.commissioned_by %}<p>{{ labels.patron }} · {{ page.commissioned_by | edition_links }}</p>{% endif %}
 {% if page.attested_at %}
   {% assign number = page.attested_at | split: '/pages/' | last | split: '/' | first %}
-  <p>Verzeichniss {{ page.register }} · <a href="https://digital.zlb.de/viewer/image/15818591/{{ number }}/">ZLB-Faksimile, Scan {{ number }}</a></p>
+  <p>{{ labels.register }} {{ page.register }} · <a href="https://digital.zlb.de/viewer/image/15818591/{{ number }}/">{{ labels.facsimile }}, Scan {{ number }}</a></p>
 {% endif %}
 {{ content }}
 {% if page.aliases and page.aliases.size > 0 %}
-<p>Namensformen im Text · {{ page.aliases | join: " · " | escape }}</p>
+<p>{{ labels.variants }} · {{ page.aliases | join: " · " | escape }}</p>
 {% endif %}
-<h3>Fundstellen</h3>
+<h3>{{ labels.mentions }}</h3>
 <ul>
   {% for mention in page.mentions %}
     <li><a href="{{ mention.url | relative_url }}">{{ mention.title | escape }}</a></li>

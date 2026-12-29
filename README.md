@@ -14,6 +14,18 @@ Use Markdown emphasis around a wikilink to retain the printed distinction, for e
 
 Each wikilink target is the filename of a Markdown record in [_entities](_entities). Its frontmatter supplies a display title, entity type and any recorded variants. `subjects`, `contributor`, `artist` and `engraver` connect the text and plate to the corresponding records. Plate captions and separately credited directors or printers are recorded where applicable. Subscriber records preserve the printed designation and the canvas where it occurs. A register record can point to an identified person through `refers_to`. Wikidata identifiers use `wikidata: Q…`. GND identifiers use `gnd` and take string values, including leading zeros or a final X. The optional `birth_year` and `death_year` fields come from the identified Wikidata record. Buildings can link to the Berliner Denkmaldatenbank and record the original architect, location and patron. Jekyll renders the authority links and generates each entity's list of occurrences.
 
+## Reading and editing the English edition
+
+The [English contents](_translations/edition/index.md) are published at `/en/edition/`. The 105 views and six accompanying texts each have a paired Markdown file in [_translations](_translations). For example, [German 41b](_posts/1833-01-01-41b.md) and [English 41b](_translations/41b.md) are published at `/41b/` and `/en/41b/`. The translations were prepared directly from the German transcription with OpenAI Codex. They retain the period narrator, historical units and original sequence. The labels of the wikilinks can be translated while their targets stay the same.
+
+A second editorial pass compared each English text with the German transcription and checked doubtful readings against the ZLB page images. The English uses British spelling, conventional English names for rulers and consistent spellings for recurring names in the prose. The German preserves the printed forms. For example, the architect named “Gontaud” in [the German account of the Marble Palace](_posts/1833-01-01-42a.md) appears as “Gontard” in the [English version](_translations/42a.md). The subscriber lists retain abbreviated names. Where the guide contradicts itself, the translation keeps the figures in each passage and an editor’s note can point to the other reading, as in [the Danzig House](_translations/49a.md).
+
+Keep the translated title, subtitle, plate caption and printed heading in English frontmatter where applicable. Jekyll takes images, publication references, credits and subjects from the German source. It keeps the German transcription status separate. Each translated footnote retains the original key and begins with `**Original note.**`. Use a separate key for a new note, for example `[^tn-1]: **Translator’s note.** …` for language or `[^ed-1]: **Editor’s note.** …` for textual evidence.
+
+For an entity, supply an optional `title_en` and an English rendering of any descriptive prose in `description_en`. The English subscriber pages take their entries from the four translated lists. Identifiers, original name forms and dates belong to the shared entity record. The two sets of backlinks are generated separately.
+
+## Site
+
 The site uses [Jekyll](https://jekyllrb.com) and the [Barber theme](https://github.com/samesies/barber-jekyll). It is deployed with [Netlify](https://www.netlify.com).
 
 The [Quartz migration plan](_plans/quartz-migration.md) sets out how to preserve this edition's URLs and build the graph and spatial index with Quartz 5, MapLibre and Allmaps.

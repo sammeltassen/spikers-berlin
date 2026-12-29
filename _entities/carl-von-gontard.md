@@ -8,6 +8,7 @@ entity_type: Person
 aliases:
 - C. v. Gontard
 - Gontard
+- Gontaud
 - Gontard's
 - Gontard’s
 - v. Gontard

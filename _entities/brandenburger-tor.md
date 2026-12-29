@@ -1,5 +1,6 @@
 ---
 title: Brandenburger Tor
+title_en: "Brandenburg Gate, Berlin"
 located_in: '[[berlin]]'
 original_architect: '[[carl-gotthard-langhans]]'
 commissioned_by: '[[friedrich-wilhelm-ii-von-preussen]]'

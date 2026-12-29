@@ -88,7 +88,7 @@ transcription_status: collated
 - – Hegemeister *[[subscribent-12-v-bernouth|v. Bernouth]]*.
 - – Geh. Rath *[[subscribent-12-beuth|Beuth]]*.
 - – [[subscribent-12-gebr-borntraeger|Gebr.]] *[[subscribent-12-gebr-borntraeger|Borntraeger]]*, Buchhändler in Königsberg i. Pr.
-- – *[[subscribent-12-borrosch-andre|Borrosch & Andre]]*, Buchhändler in Prag.
+- – *[[subscribent-12-borrosch-andre|Borrosch & André]]*, Buchhändler in Prag.
 - – Gen. Maj. *[[subscribent-12-v-brauchitsch|v. Brauchitsch]]* in [[potsdam|Potsdam]].
 - – Kaufmann *[[subscribent-12-hugo-brendel|Hugo Brendel]]*.
 - Se. Excellenz der Geh. Staats-Minister Freiherr *[[subscribent-12-v-brenn|v. Brenn]]*.
@@ -210,8 +210,7 @@ transcription_status: collated
 
 #### M.
 
-- [[subscribent-13-se-excellenz-der-geh-staats-u-finanz-minister|Se. Excellenz der Geh. Staats-u. Finanz-Minister]]
-- Hr. *[[subscribent-13-maassen|Maassen]]*.
+- [[subscribent-13-se-excellenz-der-geh-staats-u-finanz-minister|Se. Excellenz der Geh. Staats-u. Finanz-Minister]] Hr. *[[subscribent-13-maassen|Maassen]]*.
 - Hr. [[subscribent-13-a-marcus|A.]] *[[subscribent-13-a-marcus|Marcus]]*, Buchhändler in Bonn.
 - – Graf *[[subscribent-13-st-marsan|St. Marsan]]*, Königl. Sardinischer Legations-Secretair.
 - – *[[subscribent-13-jos-max-comp-in-breslau|Jos. Max &]]* [[subscribent-13-jos-max-comp-in-breslau|Comp. in Breslau]].
@@ -227,6 +226,9 @@ transcription_status: collated
 - Hr. *[[subscribent-13-e-neubourg|E. Neubourg]]*, Buchhändler in Breslau.
 - – *[[subscribent-13-j-ii-v-neuenkirchen-mitredacteur-der-staatszeitung|J. H. v. Neuenkirchen]]*, Mitredacteur der Staatszeitung.
 - – Geh. Reg. Rath *[[subscribent-13-v-nicolovius|v. Nicolovius]]*.
+
+#### O.
+
 - Hr. Geh. Leg. Rath *[[subscribent-13-v-olfers|v. Olfers]]* in Bern.
 - – [[subscribent-13-professor-osann|Professor]] *[[subscribent-13-professor-osann|Osann]]*.
 

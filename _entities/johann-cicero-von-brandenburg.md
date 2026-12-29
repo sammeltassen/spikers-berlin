@@ -1,5 +1,6 @@
 ---
 title: Johann Cicero von Brandenburg
+title_en: "John Cicero of Brandenburg"
 entity_type: Person
 wikidata: Q702209
 gnd: '128964421'

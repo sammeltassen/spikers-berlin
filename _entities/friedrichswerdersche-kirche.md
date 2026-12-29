@@ -1,5 +1,6 @@
 ---
 title: Friedrichswerdersche Kirche
+title_en: "Friedrichswerder Church"
 located_in: '[[berlin]]'
 original_architect: '[[karl-friedrich-schinkel]]'
 berlin_monument_id: '09065027'

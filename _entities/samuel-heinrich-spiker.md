@@ -1,5 +1,6 @@
 ---
 title: Samuel Heinrich Spiker
+description_en: "Named on the title page as the author of the topographical and historical notes."
 gnd: '117491055'
 wikidata: Q15454372
 birth_year: 1786

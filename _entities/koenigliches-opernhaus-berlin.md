@@ -1,5 +1,6 @@
 ---
 title: Königliches Opernhaus Berlin
+title_en: "Royal Opera House, Berlin"
 located_in: '[[berlin]]'
 original_architect: '[[georg-wenzeslaus-von-knobelsdorff]]'
 commissioned_by: '[[friedrich-ii-von-preussen]]'

@@ -1,4 +1,5 @@
 ---
 title: Wiese
-entity_type: Person
+title_en: Meadow land
+entity_type: Begriff
 ---

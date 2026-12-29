@@ -1,5 +1,6 @@
 ---
 title: Friedrich Wilhelm I. von Preussen
+title_en: "Frederick William I of Prussia"
 wikidata: Q105013
 gnd: '118535978'
 birth_year: 1688

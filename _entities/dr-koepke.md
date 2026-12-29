@@ -1,5 +1,6 @@
 ---
 title: Dr. Köpke
+description_en: "According to the publisher’s note in Part 19, Dr Köpke took over the work of writing the subsequent instalments."
 entity_type: Person
 ---
 

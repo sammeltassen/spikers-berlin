@@ -1,5 +1,6 @@
 ---
 title: Friedrich Wilhelm II. von Preussen
+title_en: "Frederick William II of Prussia"
 wikidata: Q152229
 gnd: 11869362X
 birth_year: 1744
