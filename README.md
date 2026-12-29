@@ -6,7 +6,7 @@ A digital edition of *Berlin und seine Umgebungen im neunzehnten Jahrhundert*, p
 
 The [printed contents](edition/index.md) links to the guide entries, title pages, dedication and four subscriber registers. Each file in [_posts](_posts) represents one illustrated view. Its stable `plate_id` also identifies that view in the project's map data where a feature exists. Some engravings share a scan. The two Klein-Glienicke entries share a printed heading and reproduce successive parts of its text.
 
-The text preserves historical German spelling. The 105 entries and six accompanying texts have been collated against the 186 canvases of the ZLB edition. The page images came from the ZLB's scan PDF. Their canvas identifiers and sequence come from the IIIF manifest. The `collated` status records an OCR-assisted line comparison with visual review of discrepancies. It is one editorial pass. The [proofreading record](_plans/proofreading.md) describes its coverage and gives examples that can be checked against the scans.
+The text preserves historical German spelling. The 105 entries and six accompanying texts have been collated against the 186 canvases of the ZLB edition. The page images came from the ZLB's scan PDF. Their canvas identifiers and sequence come from the IIIF manifest. The `collated` status records an OCR-assisted line comparison with visual review of discrepancies.
 
 The links at the foot of each published entry open its scans. `source_canvases` lists the text leaves in order, `plate_canvas` identifies the engraving and `printed_pages` gives the book's pagination where available. `source_range` identifies the corresponding section in the IIIF manifest. When a catalogue title differs materially from the printed heading, `source_heading` records the latter.
 
@@ -28,4 +28,6 @@ For an entity, supply an optional `title_en` and an English rendering of any des
 
 The site uses [Jekyll](https://jekyllrb.com) and the [Barber theme](https://github.com/samesies/barber-jekyll). It is deployed with [Netlify](https://www.netlify.com).
 
-The [Quartz migration plan](_plans/quartz-migration.md) sets out how to preserve this edition's URLs and build the graph and spatial index with Quartz 5, MapLibre and Allmaps.
+## Running the site
+
+With Ruby 3.1 and Bundler installed, run `bundle install` and then `bundle exec jekyll serve`. The preview defaults to `http://127.0.0.1:4000/`. To use another port, add `--port 4331`. Run `bundle exec jekyll build` to generate the static site in `_site/`. The compiled Barber styles and scripts are included in `assets/`.

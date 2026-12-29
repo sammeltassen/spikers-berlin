@@ -91,4 +91,8 @@ exclude:
   - Gemfile.lock
   - gulpfile.js
   - package.json
+  - package-lock.json
+  - netlify.toml
+  - tools
+  - assets/pdf/15818591.pdf
   - README.md
