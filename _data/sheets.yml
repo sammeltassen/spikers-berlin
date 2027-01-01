@@ -1,0 +1,326 @@
+# SBB Kart. Y 44237. Sheet 00 is the title leaf. Pixel boxes are x, y, width, height
+# on the unrotated original. Skew in degrees is corrected only in the previews.
+# thumb_y positions the 3:2 thumbnail crop on the upright view, from 0 (top) to 100 (bottom).
+- id: "00"
+  width: 3940
+  height: 4251
+  plates:
+    00a: { region: [1126, 1986, 2302, 1351], skew: 0.02 }
+- id: "01"
+  width: 3868
+  height: 4239
+  turn: right
+  plates:
+    01a: { region: [1027, 325, 2247, 1519], skew: 0.2, thumb_y: 8 }
+    01b: { region: [1019, 2373, 2235, 1483], skew: 0.48, thumb_y: 100 }
+- id: "02"
+  width: 3688
+  height: 4215
+  plates:
+    02a: { region: [863, 233, 2243, 1504], skew: 0.06 }
+    02b: { region: [856, 2262, 2228, 1501], skew: -0.25 }
+- id: "03"
+  width: 3760
+  height: 4215
+  plates:
+    03a: { region: [902, 341, 2348, 1335], skew: 0.47 }
+    03b: { region: [980, 2294, 2211, 1458], skew: 0.47 }
+- id: "04"
+  width: 3688
+  height: 4239
+  plates:
+    04a: { region: [861, 426, 2300, 1334], skew: 0.12 }
+    04b: { region: [852, 2349, 2308, 1340], skew: 0.14 }
+- id: "05"
+  width: 3664
+  height: 4227
+  turn: right
+  plates:
+    05a: { region: [820, 285, 2149, 1717], skew: 0.44, thumb_y: 34 }
+    05b: { region: [817, 2701, 2137, 1238], skew: -0.07, thumb_y: 71 }
+- id: "06"
+  width: 3688
+  height: 4215
+  plates:
+    06a: { region: [911, 345, 2243, 1459], skew: 0.45 }
+    06b: { region: [871, 2372, 2227, 1479], skew: 0.3 }
+- id: "07"
+  width: 3772
+  height: 4191
+  plates:
+    07a: { region: [957, 290, 2217, 1470], skew: 0.25 }
+    07b: { region: [942, 2326, 2233, 1485], skew: -0.01 }
+- id: "08"
+  width: 3711
+  height: 4203
+  plates:
+    08a: { region: [916, 319, 2252, 1479], skew: 0.37 }
+    08b: { region: [905, 2305, 2236, 1497], skew: 0.28 }
+- id: "09"
+  width: 3736
+  height: 4203
+  plates:
+    09a: { region: [869, 294, 2258, 1489], skew: 0.13 }
+    09b: { region: [878, 2251, 2239, 1482], skew: 0.09 }
+- id: "10"
+  width: 3760
+  height: 4227
+  plates:
+    10a: { region: [922, 354, 2226, 1477], skew: 0.91 }
+    10b: { region: [879, 2347, 2227, 1476], skew: 1.06 }
+- id: "11"
+  width: 3732
+  height: 4191
+  plates:
+    11a: { region: [876, 369, 2290, 1346], skew: -0.09 }
+    11b: { region: [870, 2299, 2296, 1349], skew: -0.11 }
+- id: "12"
+  width: 3732
+  height: 4191
+  plates:
+    12a: { region: [949, 295, 2211, 1487], skew: 0.96 }
+    12b: { region: [889, 2325, 2256, 1491], skew: 0.58 }
+- id: "13"
+  width: 3744
+  height: 4191
+  plates:
+    13a: { region: [922, 201, 2236, 1503], skew: -0.38 }
+    13b: { region: [925, 2379, 2237, 1495], skew: -0.13 }
+- id: "14"
+  width: 3732
+  height: 4191
+  plates:
+    14a: { region: [899, 242, 2266, 1477], skew: 0.01 }
+    14b: { region: [912, 2376, 2262, 1483], skew: -0.15 }
+- id: "15"
+  width: 3720
+  height: 4203
+  plates:
+    15a: { region: [852, 291, 2238, 1486], skew: 0.13 }
+    15b: { region: [842, 2278, 2242, 1513], skew: 0.08 }
+- id: "16"
+  width: 3732
+  height: 4227
+  plates:
+    16a: { region: [931, 363, 2229, 1469], skew: 0.66 }
+    16b: { region: [912, 2365, 2213, 1455], skew: -0.02 }
+- id: "17"
+  width: 3708
+  height: 4179
+  turn: right
+  plates:
+    17a: { region: [915, 265, 2222, 1466], skew: -0.21, thumb_y: 97 }
+    17b: { region: [912, 2398, 2228, 1474], skew: 0.06, thumb_y: 49 }
+- id: "18"
+  width: 3720
+  height: 4167
+  plates:
+    18a: { region: [874, 244, 2277, 1423], skew: -0.19 }
+    18b: { region: [885, 2264, 2268, 1496], skew: -0.28 }
+- id: "19"
+  width: 3732
+  height: 4203
+  plates:
+    19a: { region: [882, 240, 2320, 1481], skew: 0.44 }
+    19b: { region: [908, 2409, 2233, 1523], skew: 0.64 }
+- id: "20"
+  width: 3684
+  height: 4203
+  plates:
+    20a: { region: [852, 173, 2335, 1486], skew: 0.24 }
+    20b: { region: [883, 2360, 2226, 1505], skew: 0.38 }
+- id: "21"
+  width: 3780
+  height: 4191
+  plates:
+    21a: { region: [951, 250, 2243, 1478], skew: 0.43 }
+    21b: { region: [948, 2420, 2231, 1455], skew: 0.2 }
+- id: "22"
+  width: 3732
+  height: 4203
+  plates:
+    22a: { region: [903, 187, 2244, 1492], skew: 0.5 }
+    22b: { region: [870, 2424, 2280, 1476], skew: 0.15 }
+- id: "23"
+  width: 3720
+  height: 4191
+  plates:
+    23a: { region: [896, 211, 2312, 1464], skew: 0.01 }
+    23b: { region: [850, 2343, 2341, 1508], skew: -0.01 }
+- id: "24"
+  width: 3708
+  height: 4191
+  plates:
+    24a: { region: [894, 250, 2219, 1499], skew: 0.49 }
+    24b: { region: [838, 2298, 2347, 1473], skew: 0.08 }
+- id: "25"
+  width: 3732
+  height: 4179
+  plates:
+    25a: { region: [918, 378, 2239, 1451], skew: 0.52 }
+    25b: { region: [936, 2239, 2231, 1454], skew: 0.1 }
+- id: "26"
+  width: 3756
+  height: 4203
+  turn: right
+  plates:
+    26a: { region: [936, 267, 2256, 1465], skew: 0.71, thumb_y: 76 }
+    26b: { region: [911, 2409, 2249, 1473], skew: 0.62, thumb_y: 32 }
+- id: "27"
+  width: 3780
+  height: 4251
+  plates:
+    27a: { region: [970, 299, 2235, 1509], skew: 0.22 }
+    27b: { region: [940, 2294, 2247, 1604], skew: 0.61 }
+- id: "28"
+  width: 3744
+  height: 4203
+  plates:
+    28a: { region: [948, 283, 2256, 1480], skew: -0.17 }
+    28b: { region: [915, 2315, 2336, 1477], skew: -0.24 }
+- id: "29"
+  width: 3768
+  height: 4179
+  plates:
+    29a: { region: [902, 259, 2395, 1564], skew: -0.35 }
+    29b: { region: [981, 2349, 2269, 1488], skew: 0.0 }
+- id: "30"
+  width: 3720
+  height: 4179
+  plates:
+    30a: { region: [866, 272, 2360, 1459], skew: -0.14 }
+    30b: { region: [891, 2326, 2333, 1524], skew: -0.28 }
+- id: "31"
+  width: 3732
+  height: 4191
+  plates:
+    31a: { region: [952, 207, 2208, 1466], skew: 0.43 }
+    31b: { region: [925, 2408, 2244, 1467], skew: 0.13 }
+- id: "32"
+  width: 3768
+  height: 4203
+  plates:
+    32a: { region: [900, 256, 2406, 1591], skew: 0.07 }
+    32b: { region: [898, 2279, 2396, 1584], skew: 0.06 }
+- id: "33"
+  width: 3672
+  height: 4203
+  plates:
+    33a: { region: [892, 319, 2256, 1485], skew: 0.48 }
+    33b: { region: [869, 2296, 2264, 1505], skew: 0.46 }
+- id: "34"
+  width: 3804
+  height: 4203
+  plates:
+    34a: { region: [1022, 273, 2245, 1505], skew: 0.49 }
+    34b: { region: [992, 2292, 2253, 1494], skew: 0.52 }
+- id: "35"
+  width: 3696
+  height: 4203
+  plates:
+    35a: { region: [923, 248, 2190, 1589], skew: 0.29 }
+    35b: { region: [789, 2349, 2420, 1560], skew: 0.7 }
+- id: "36"
+  width: 3792
+  height: 4215
+  plates:
+    36a: { region: [891, 248, 2438, 1628], skew: 0.48 }
+    36b: { region: [976, 2394, 2222, 1466], skew: 0.44 }
+- id: "37"
+  width: 3756
+  height: 4203
+  plates:
+    37a: { region: [963, 281, 2221, 1507], skew: 0.24 }
+    37b: { region: [963, 2320, 2234, 1497], skew: 0.35 }
+- id: "38"
+  width: 3732
+  height: 4215
+  plates:
+    38a: { region: [884, 254, 2323, 1596], skew: 0.28 }
+    38b: { region: [839, 2329, 2392, 1596], skew: 0.39 }
+- id: "39"
+  width: 3756
+  height: 4215
+  turn: right
+  plates:
+    39a: { region: [962, 255, 2117, 1644], skew: 0.38, thumb_y: 29 }
+    39b: { region: [951, 2352, 2110, 1608], skew: 0.34, thumb_y: 9 }
+- id: "40"
+  width: 3768
+  height: 4227
+  plates:
+    40a: { region: [921, 226, 2346, 1597], skew: -0.17 }
+    40b: { region: [907, 2298, 2369, 1594], skew: -0.24 }
+- id: "41"
+  width: 3720
+  height: 4215
+  plates:
+    41a: { region: [847, 232, 2369, 1603], skew: 0.07 }
+    41b: { region: [848, 2337, 2358, 1573], skew: -0.22 }
+- id: "42"
+  width: 3780
+  height: 4239
+  turn: right
+  plates:
+    42a: { region: [872, 202, 2214, 1650], skew: -0.1, thumb_y: 30 }
+    42b: { region: [880, 2468, 2208, 1569], skew: 0.0, thumb_y: 99 }
+- id: "43"
+  width: 3732
+  height: 4203
+  plates:
+    43a: { region: [856, 217, 2427, 1527], skew: 0.39 }
+    43b: { region: [877, 2381, 2347, 1557], skew: 0.25 }
+- id: "44"
+  width: 3732
+  height: 4215
+  plates:
+    44a: { region: [849, 218, 2397, 1503], skew: -0.03 }
+    44b: { region: [859, 2436, 2379, 1527], skew: -0.04 }
+- id: "45"
+  width: 3720
+  height: 4191
+  plates:
+    45a: { region: [932, 245, 2216, 1507], skew: 0.58 }
+    45b: { region: [910, 2305, 2217, 1499], skew: 0.42 }
+- id: "46"
+  width: 3744
+  height: 4227
+  plates:
+    46a: { region: [873, 222, 2370, 1577], skew: 0.23 }
+    46b: { region: [869, 2275, 2353, 1607], skew: 0.07 }
+- id: "47"
+  width: 3744
+  height: 4227
+  plates:
+    47a: { region: [846, 248, 2424, 1594], skew: -0.81 }
+    47b: { region: [877, 2334, 2420, 1590], skew: -0.93 }
+- id: "48"
+  width: 3720
+  height: 4239
+  plates:
+    48a: { region: [800, 231, 2430, 1577], skew: -0.42 }
+    48b: { region: [836, 2307, 2417, 1619], skew: -0.61 }
+- id: "49"
+  width: 3768
+  height: 4203
+  plates:
+    49a: { region: [882, 219, 2375, 1614], skew: -0.31 }
+    49b: { region: [900, 2292, 2367, 1600], skew: -0.4 }
+- id: "50"
+  width: 3744
+  height: 4203
+  plates:
+    50a: { region: [869, 267, 2373, 1584], skew: 0.47 }
+    50b: { region: [880, 2273, 2342, 1551], skew: 0.18 }
+- id: "51"
+  width: 3696
+  height: 4215
+  plates:
+    51a: { region: [822, 277, 2380, 1477], skew: -0.05 }
+    51b: { region: [815, 2242, 2389, 1518], skew: 0.09 }
+- id: "52"
+  width: 3708
+  height: 4203
+  plates:
+    52a: { region: [771, 245, 2418, 1586], skew: 0.18 }
+    52b: { region: [767, 2304, 2437, 1613], skew: 0.2 }

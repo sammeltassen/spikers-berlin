@@ -1,0 +1,187 @@
+{
+  "type": "Annotation",
+  "id": "https://annotations.allmaps.org/maps/WJgmWwqRZZWhrTYw",
+  "@context": [
+    "http://www.w3.org/ns/anno.jsonld",
+    "http://geojson.org/geojson-ld/geojson-context.jsonld",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "motivation": "georeferencing",
+  "target": {
+    "type": "Image",
+    "source": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0/full/full/0/default.jpg",
+    "service": [
+      {
+        "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0",
+        "type": "ImageService2"
+      }
+    ],
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"12284\" height=\"8986\"><polygon points=\"149,265 1164,262 1395,120 5320,117 5542,257 12010,267 11981,8729 8079,8738 8021,8824 6433,8835 5773,8756 321,8754 322,1511 156,1169 149,265\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "purpose": "gcp-georeferencing",
+    "transformation": {
+      "type": "polynomial",
+      "order": 0
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "id": "9Zw9CuQBM6n1tYd5",
+        "properties": {
+          "pixelCoords": [
+            1540,
+            4056
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.3797515,
+            52.5161273
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "DZapazWXzyMRSnET",
+        "properties": {
+          "pixelCoords": [
+            6431,
+            3807
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.4126073,
+            52.5170069
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "FLdMrbQdPDGE8JwZ",
+        "properties": {
+          "pixelCoords": [
+            4524,
+            1857
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.3997879,
+            52.5254987
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "MrBR644yFfTkCV1Z",
+        "properties": {
+          "pixelCoords": [
+            5490,
+            2976
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.406627,
+            52.5205539
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "Skz6pVbQTvj9muVX",
+        "properties": {
+          "pixelCoords": [
+            4437,
+            3248
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.3995353,
+            52.5194571
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "Vkqpeaxn391A1mPf",
+        "properties": {
+          "pixelCoords": [
+            8140,
+            7028
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.4241165,
+            52.5034087
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "Zu7rRVrGkngm3ksP",
+        "properties": {
+          "pixelCoords": [
+            3386,
+            8084
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.3917749,
+            52.4989661
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "e2GXhCwxD4JwsjBA",
+        "properties": {
+          "pixelCoords": [
+            1368,
+            5612
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.3784407,
+            52.5096391
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "f3SN9PRuHQ4thV6Q",
+        "properties": {
+          "pixelCoords": [
+            5697,
+            3836
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            13.4076737,
+            52.5170132
+          ]
+        }
+      }
+    ]
+  }
+}

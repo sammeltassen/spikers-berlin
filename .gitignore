@@ -4,5 +4,12 @@
 node_modules/
 
 _site
+_site-editions/
+.bundle/
+/vendor/
+.jekyll-cache/
 .sass-cache
 .jekyll-metadata
+_data/raw_images/
+_source_data/
+assets/pdf/15818591.pdf

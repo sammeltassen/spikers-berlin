@@ -1,7 +1,7 @@
 <nav>
   <ul class="header__list">
-    <li><a href="{{ '/' | prepend: site.baseurl }}">Locations</a></li>
-    <li><a href="{{ '/essay' | prepend: site.baseurl }}">Essay</a></li>
-    <li><a href="{{ '/about' | prepend: site.baseurl }}">About</a></li>
+    {% for item in site.navigation %}
+      <li><a href="{{ item.translations[page.lang] | default: item.path | relative_url }}">{{ item.title | escape }}</a></li>
+    {% endfor %}
   </ul>
 </nav>

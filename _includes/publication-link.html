@@ -1,0 +1,10 @@
+{%- capture credit -%}{{ include.title }} · {{ include.label }}{%- endcapture -%}
+<a class="reader-link" href="{{ include.url | escape }}"
+   data-se-viewer="{{ credit | escape }}" data-manifest="{{ include.manifest | relative_url | escape }}"
+   {% if include.scan %}data-scan="{{ include.scan }}"{% endif %}
+   {% if include.collection %}data-collection{% endif %}>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 7c-2-2-5-3-10-2v14c5-1 8 0 10 2 2-2 5-3 10-2V5c-5-1-8 0-10 2Zm0 0v14"/>
+  </svg>
+  <span>View here<span class="visually-hidden"> · {{ credit | escape }}</span></span>
+</a>

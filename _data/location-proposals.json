@@ -1,0 +1,1860 @@
+[
+  {
+    "id": "00a-berlin",
+    "plates": [
+      "00a"
+    ],
+    "sites": [
+      "berlin"
+    ],
+    "label": "Kreuzberg · Blick auf Berlin",
+    "kind": "Blickstandort",
+    "precision": "Anhöhe",
+    "status": "pending",
+    "coordinates": [
+      13.381464,
+      52.487661
+    ],
+    "evidence": "Die Bildunterschrift nennt den Kreuzberg als Standort des Blicks nach Berlin. Der Punkt bezeichnet die Höhe beim Denkmal, nicht den exakten Stand des Zeichners.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q819820"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "04a-friedrichs-waisenhaus",
+    "plates": [
+      "04a",
+      "20b"
+    ],
+    "sites": [
+      "friedrichs-waisenhaus"
+    ],
+    "label": "Friedrichs-Waisenhaus",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.414514,
+      52.515322
+    ],
+    "evidence": "Der Grundriss mit Hof und Kirche ist am Nordufer als Waisenhaus beschriftet.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      6638,
+      4234
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "04a-waisenbruecke",
+    "plates": [
+      "04a"
+    ],
+    "sites": [
+      "waisenbruecke"
+    ],
+    "label": "Waisenbrücke",
+    "kind": "Bildgegenstand",
+    "precision": "Brückenstelle",
+    "status": "pending",
+    "coordinates": [
+      13.4153,
+      52.5147
+    ],
+    "evidence": "Zweiter Bildgegenstand. Die frühere Waisenbrücke lag an der Spree neben dem Waisenhaus. Der Text nennt zusätzlich die Stralauer Brücke im Vordergrund.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1526462"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "04b-berliner-zeughaus",
+    "plates": [
+      "04b"
+    ],
+    "sites": [
+      "berliner-zeughaus"
+    ],
+    "label": "Berliner Zeughaus",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3969,
+      52.5178
+    ],
+    "evidence": "Separater Standort des Zeughauses im Doppelmotiv mit der Neuen Wache.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q196970"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "13b-schlossplatz",
+    "plates": [
+      "13b"
+    ],
+    "sites": [
+      "schlossplatz",
+      "berliner-schloss"
+    ],
+    "label": "Schlossplatz",
+    "kind": "Bildgegenstand",
+    "precision": "Platz",
+    "status": "pending",
+    "coordinates": [
+      13.402162,
+      52.516134
+    ],
+    "evidence": "Schloßplatz vor dem Schloss und dem königlichen Marstall. Die Tafel beschreibt den Platz und die angrenzende Schlossfront.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      4845,
+      4064
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "14a-prinz-albrecht-palais",
+    "plates": [
+      "14a",
+      "29a"
+    ],
+    "sites": [
+      "prinz-albrecht-palais"
+    ],
+    "label": "Prinz-Albrecht-Palais",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3856,
+      52.5061
+    ],
+    "evidence": "Standort des historischen Prinz-Albrecht-Palais an der Wilhelmstraße. Beide Tafeln zeigen dasselbe Palais.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2110526"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "14b-gropiussches-diorama",
+    "plates": [
+      "14b"
+    ],
+    "sites": [
+      "gropiussches-diorama"
+    ],
+    "label": "Gropiussches Diorama",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.391513,
+      52.520224
+    ],
+    "evidence": "Der beschriftete Diorama-Bau steht nördlich der Georgenstraße. Südlich gegenüber sind Gropius’ Atelier und Panorama eingetragen.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3290,
+      3135
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "15a-koenigliches-opernhaus-berlin",
+    "plates": [
+      "15a"
+    ],
+    "sites": [
+      "koenigliches-opernhaus-berlin"
+    ],
+    "label": "Königliches Opernhaus Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.394722,
+      52.516667
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q312576"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "15b-koenigliche-bibliothek-berlin",
+    "plates": [
+      "15b"
+    ],
+    "sites": [
+      "koenigliche-bibliothek-berlin"
+    ],
+    "label": "Königliche Bibliothek Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3933,
+      52.5164
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q435399"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "16a-koenigliche-bank-berlin",
+    "plates": [
+      "16a"
+    ],
+    "sites": [
+      "koenigliche-bank-berlin"
+    ],
+    "label": "Königliche Bank Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.397777,
+      52.514013
+    ],
+    "evidence": "Das Grundstück ist als „Königl. Banco“ beschriftet. Spiker nennt die Jägerstraße.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      4215,
+      4560
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "16b-mineralwasser-trinkanstalt",
+    "plates": [
+      "16b"
+    ],
+    "sites": [
+      "mineralwasser-trinkanstalt"
+    ],
+    "label": "Mineralwasser-Trinkanstalt",
+    "kind": "Bildgegenstand",
+    "precision": "Anlage",
+    "status": "pending",
+    "coordinates": [
+      13.398288,
+      52.500886
+    ],
+    "evidence": "Der „Brunnen-Garten“ liegt südlich der Husarenstraße. Der Punkt bezeichnet die Gartenanlage.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      4325,
+      7590
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "17a-nationaldenkmal-auf-dem-kreuzberg",
+    "plates": [
+      "17a"
+    ],
+    "sites": [
+      "nationaldenkmal-auf-dem-kreuzberg"
+    ],
+    "label": "Nationaldenkmal auf dem Kreuzberg",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.381464,
+      52.487661
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q819820"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "17b-altes-museum",
+    "plates": [
+      "17b"
+    ],
+    "sites": [
+      "altes-museum"
+    ],
+    "label": "Altes Museum",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.398734,
+      52.519449
+    ],
+    "evidence": "Weitere Ansicht desselben Bauwerks. Übernahme des vorhandenen Kartenpunkts der Tafel 12b für die Zuordnung; der genaue Aufnahmestandpunkt ist offen.",
+    "sources": [
+      "/12b/"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "18a-atelier-der-gebrueder-gropius",
+    "plates": [
+      "18a"
+    ],
+    "sites": [
+      "atelier-der-gebrueder-gropius"
+    ],
+    "label": "Atelier der Gebrüder Gropius",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.391769,
+      52.51988
+    ],
+    "evidence": "„Gropius Atelier“ südlich der Georgenstraße am Eckgrundstück. Das getrennte Diorama liegt auf der anderen Straßenseite.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3328,
+      3214
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "18b-st-hedwigs-kirche",
+    "plates": [
+      "18b"
+    ],
+    "sites": [
+      "st-hedwigs-kirche"
+    ],
+    "label": "St.-Hedwigs-Kirche",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.394858,
+      52.515772
+    ],
+    "evidence": "Als „Kathol. Kirche“ ist die runde Hedwigskirche hinter dem Opernplatz eingezeichnet.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3787,
+      4158
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "19a-charite",
+    "plates": [
+      "19a"
+    ],
+    "sites": [
+      "charite"
+    ],
+    "label": "Charité",
+    "kind": "Bildgegenstand",
+    "precision": "Anlage",
+    "status": "pending",
+    "coordinates": [
+      13.378011,
+      52.524791
+    ],
+    "evidence": "Historisches Charité-Gelände am Garten. Selter unterscheidet die neue Charité und das ältere Krankenhaus. Die genaue Position des abgebildeten Flügels ist zu prüfen.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      1320,
+      2100
+    ],
+    "confidence": "gering"
+  },
+  {
+    "id": "19b-cadettenhaus",
+    "plates": [
+      "19b"
+    ],
+    "sites": [
+      "cadettenhaus"
+    ],
+    "label": "Cadettenhaus",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.414246,
+      52.518698
+    ],
+    "evidence": "Gebäudeflügel der beschrifteten „Cadetten Anstalt“ am ehemaligen Festungsgraben.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      6590,
+      3455
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "20a-circus-vor-dem-brandenburger-tor",
+    "plates": [
+      "20a"
+    ],
+    "sites": [
+      "circus-vor-dem-brandenburger-tor"
+    ],
+    "label": "Circus vor dem Brandenburger Tor",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.376417,
+      52.517788
+    ],
+    "evidence": "Selter zeigt den polygonalen, ausdrücklich als Circus bezeichneten Bau westlich des Brandenburger Tors.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      1108,
+      3719
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "21a-sing-akademie",
+    "plates": [
+      "21a"
+    ],
+    "sites": [
+      "sing-akademie"
+    ],
+    "label": "Sing-Akademie",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.395333,
+      52.519031
+    ],
+    "evidence": "„Sing-Academie“ hinter dem Universitätsgebäude. Der Punkt liegt an dem eingetragenen Bau.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3847,
+      3405
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "21b-koenigliches-postgebaeude",
+    "plates": [
+      "21b"
+    ],
+    "sites": [
+      "koenigliches-postgebaeude"
+    ],
+    "label": "Königliches Postgebäude",
+    "kind": "Bildgegenstand",
+    "precision": "Anlage",
+    "status": "pending",
+    "coordinates": [
+      13.405684,
+      52.518582
+    ],
+    "evidence": "Das „Königl. Post Amt“ liegt zwischen Königsstraße und Poststraße. Der Text beschreibt den ersten Hof; die Markierung bezeichnet die Anlage.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      5349,
+      3494
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "22a-koenigliche-universitaet-berlin",
+    "plates": [
+      "22a"
+    ],
+    "sites": [
+      "koenigliche-universitaet-berlin",
+      "palais-des-prinzen-heinrich"
+    ],
+    "label": "Königliche Universität Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3933,
+      52.5181
+    ],
+    "evidence": "Die Universität nutzte das Palais des Prinzen Heinrich. Die Lage bezeichnet das Hauptgebäude für beide Namen.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2047280"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "22b-kommandantur",
+    "plates": [
+      "22b"
+    ],
+    "sites": [
+      "kommandantur"
+    ],
+    "label": "Kommandantur",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.397871,
+      52.517175
+    ],
+    "evidence": "Kommandantenhaus am Platz am Bauakademie-Ufer gegenüber dem Zeughaus; der kleine Bau ist auf Selter beschriftet.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      4220,
+      3830
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "23a-logenhaus-royal-york",
+    "plates": [
+      "23a"
+    ],
+    "sites": [
+      "logenhaus-royal-york"
+    ],
+    "label": "Logenhaus Royal York",
+    "kind": "Bildgegenstand",
+    "precision": "Straßenabschnitt",
+    "status": "pending",
+    "coordinates": [
+      13.384725,
+      52.518668
+    ],
+    "evidence": "Spiker beschreibt die Dorotheenstraße gegenüber der Kirche und den Garten zur Spree. Straßenabschnitt gegenüber der Kirche; die Parzelle und historische Nummerierung sind zu prüfen.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab",
+      "https://www.royal-york.de/grosse-loge-royal-york/geschichte/logenhaeuser.html"
+    ],
+    "pixel": [
+      2310,
+      3504
+    ],
+    "confidence": "gering"
+  },
+  {
+    "id": "23b-muehlendamm",
+    "plates": [
+      "23b"
+    ],
+    "sites": [
+      "muehlendamm"
+    ],
+    "label": "Mühlendamm",
+    "kind": "Bildgegenstand",
+    "precision": "Brückenstelle",
+    "status": "pending",
+    "coordinates": [
+      13.406944,
+      52.515278
+    ],
+    "evidence": "Die Tafel behandelt den Mühlendamm und seine Bebauung. Der Punkt bezeichnet die historische Querung ungefähr.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q101619795"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "24a-koenigsstaedtisches-theater",
+    "plates": [
+      "24a"
+    ],
+    "sites": [
+      "koenigsstaedtisches-theater"
+    ],
+    "label": "Königsstädtisches Theater",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.413462,
+      52.520989
+    ],
+    "evidence": "Das Königstädtische Theater ist an der Königsbrücke, am Rand des Alexanderplatzes, mit seinem Grundriss eingezeichnet.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      6470,
+      2927
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "24b-inselgebaeude",
+    "plates": [
+      "24b"
+    ],
+    "sites": [
+      "inselgebaeude"
+    ],
+    "label": "Inselgebäude",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.410051,
+      52.513851
+    ],
+    "evidence": "„Insel Geb.“ mit Speicher an der Inselstraße. Die Karte zeigt die Lage am Spreeufer.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      5995,
+      4580
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "25a-redernsches-palais",
+    "plates": [
+      "25a"
+    ],
+    "sites": [
+      "redernsches-palais"
+    ],
+    "label": "Redernsches Palais",
+    "kind": "Bildgegenstand",
+    "precision": "Grundstück",
+    "status": "pending",
+    "coordinates": [
+      13.380206,
+      52.516041
+    ],
+    "evidence": "Südöstliches Eckgrundstück des Pariser Platzes an den Linden. Der Text benennt Platz und Straßenfront.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      1662,
+      4117
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "25b-schloss-monbijou",
+    "plates": [
+      "25b"
+    ],
+    "sites": [
+      "schloss-monbijou"
+    ],
+    "label": "Schloss Monbijou",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3967,
+      52.5233
+    ],
+    "evidence": "Wikidata lokalisiert den verschwundenen Schlossbau im Monbijoupark.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q694382"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "26a-alte-sternwarte-berlin",
+    "plates": [
+      "26a"
+    ],
+    "sites": [
+      "alte-sternwarte-berlin"
+    ],
+    "label": "Alte Sternwarte Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.390923,
+      52.518915
+    ],
+    "evidence": "Die ehemalige Sternwarte trug den Telegraphen. Selter beschriftet den Flügel an der Dorotheenstraße mit „Telegraph“ und zeigt die Akademie.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3208,
+      3438
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "26b-parochialkirche",
+    "plates": [
+      "26b"
+    ],
+    "sites": [
+      "parochialkirche"
+    ],
+    "label": "Parochialkirche",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.4131,
+      52.5169
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1447091"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "27a-coellnisches-rathaus",
+    "plates": [
+      "27a"
+    ],
+    "sites": [
+      "coellnisches-rathaus"
+    ],
+    "label": "Cöllnisches Rathaus",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.40535,
+      52.51415
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1151048"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "27b-berlinisches-rathaus",
+    "plates": [
+      "27b"
+    ],
+    "sites": [
+      "berlinisches-rathaus"
+    ],
+    "label": "Berlinisches Rathaus",
+    "kind": "Bildgegenstand",
+    "precision": "Grundstück",
+    "status": "pending",
+    "coordinates": [
+      13.408839,
+      52.519108
+    ],
+    "evidence": "Historisches Rathaus an der Ecke Königs- und Spandauer Straße, erkennbar am vorspringenden Bau.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      5805,
+      3368
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "28a-mohrenbruecke",
+    "plates": [
+      "28a"
+    ],
+    "sites": [
+      "mohrenbruecke"
+    ],
+    "label": "Mohrenbrücke",
+    "kind": "Bildgegenstand",
+    "precision": "Brückenstelle",
+    "status": "pending",
+    "coordinates": [
+      13.395331,
+      52.512339
+    ],
+    "evidence": "„Mohren Br.“ steht an der östlichen Verlängerung der Mohrenstraße über den ehemaligen Festungsgraben.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3865,
+      4950
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "28b-granitschale-im-lustgarten",
+    "plates": [
+      "28b"
+    ],
+    "sites": [
+      "granitschale-im-lustgarten"
+    ],
+    "label": "Granitschale im Lustgarten",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3992,
+      52.5191
+    ],
+    "evidence": "Die Koordinate bezeichnet die Granitschale. Ihre historische Position vor dem Museum ist am Plan gesondert zu prüfen.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1543108"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "29b-friedrichswerdersche-kirche",
+    "plates": [
+      "29b",
+      "37a"
+    ],
+    "sites": [
+      "friedrichswerdersche-kirche"
+    ],
+    "label": "Friedrichswerdersche Kirche",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.397698,
+      52.515901
+    ],
+    "evidence": "Weitere Ansicht desselben Bauwerks. Übernahme des vorhandenen Kartenpunkts der Tafel 02a für die Zuordnung; der genaue Aufnahmestandpunkt ist offen.",
+    "sources": [
+      "/02a/"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "30a-fischerbruecke",
+    "plates": [
+      "30a"
+    ],
+    "sites": [
+      "fischerbruecke"
+    ],
+    "label": "Fischerbrücke",
+    "kind": "Bildgegenstand",
+    "precision": "Uferabschnitt",
+    "status": "pending",
+    "coordinates": [
+      13.40753,
+      52.514421
+    ],
+    "evidence": "Selter schreibt „Fischer Br.“ an das Ufer südöstlich des Mühlendamms. Die Tafel beschreibt den Zugang und die Häuserreihe am Kai.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      5628,
+      4452
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "30b-palais-radziwill",
+    "plates": [
+      "30b"
+    ],
+    "sites": [
+      "palais-radziwill"
+    ],
+    "label": "Palais Radziwill",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.38252,
+      52.512228
+    ],
+    "evidence": "Das „Hôtel de Radziwill“ liegt an der Westseite des Wilhelmsplatzes.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      2008,
+      4994
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "31a-mausoleum-charlottenburg",
+    "plates": [
+      "31a"
+    ],
+    "sites": [
+      "mausoleum-charlottenburg"
+    ],
+    "label": "Mausoleum Charlottenburg",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.2918,
+      52.5242
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1732343"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "31b-schloss-charlottenburg",
+    "plates": [
+      "31b"
+    ],
+    "sites": [
+      "schloss-charlottenburg"
+    ],
+    "label": "Schloss Charlottenburg",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.295833,
+      52.521111
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q154996"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "32a-schloss-bellevue",
+    "plates": [
+      "32a"
+    ],
+    "sites": [
+      "schloss-bellevue"
+    ],
+    "label": "Schloss Bellevue",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.353333,
+      52.5175
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q317091"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "32b-schloss-koepenick",
+    "plates": [
+      "32b"
+    ],
+    "sites": [
+      "schloss-koepenick"
+    ],
+    "label": "Schloss Köpenick",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.572778,
+      52.443889
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q563805"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "33a-wadzeck-anstalt",
+    "plates": [
+      "33a"
+    ],
+    "sites": [
+      "wadzeck-anstalt"
+    ],
+    "label": "Wadzeck-Anstalt",
+    "kind": "Bildgegenstand",
+    "precision": "Grundstück",
+    "status": "pending",
+    "coordinates": [
+      13.416133,
+      52.52439
+    ],
+    "evidence": "Selter zeichnet Wadzecks Stiftung an der Schieß- und Wadzeckstraße ein. Spiker beschreibt den Kauf des Eckgrundstücks.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab",
+      "https://www.wadzeck-stiftung.de/historie/"
+    ],
+    "pixel": [
+      6848,
+      2138
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "33b-berliner-marienkirche",
+    "plates": [
+      "33b"
+    ],
+    "sites": [
+      "berliner-marienkirche"
+    ],
+    "label": "Berliner Marienkirche",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.406952,
+      52.52065
+    ],
+    "evidence": "Weitere Ansicht desselben Bauwerks. Übernahme des vorhandenen Kartenpunkts der Tafel 01a für die Zuordnung; der genaue Aufnahmestandpunkt ist offen.",
+    "sources": [
+      "/01a/"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "34a-getreide-magazin",
+    "plates": [
+      "34a"
+    ],
+    "sites": [
+      "getreide-magazin"
+    ],
+    "label": "Getreide-Magazin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.433722,
+      52.505388
+    ],
+    "evidence": "Der lange Bau am Spreeufer ist als Königliches Getreide-Magazin beschriftet. Die Tafel zeigt die Wasserseite.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      9450,
+      6500
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "34b-gymnasium-zum-grauen-kloster",
+    "plates": [
+      "34b"
+    ],
+    "sites": [
+      "gymnasium-zum-grauen-kloster"
+    ],
+    "label": "Gymnasium zum Grauen Kloster",
+    "kind": "Bildgegenstand",
+    "precision": "Anlage",
+    "status": "pending",
+    "coordinates": [
+      13.411866,
+      52.518647
+    ],
+    "evidence": "Selter beschriftet das Gymnasium neben der Klosterkirche. Das Grundstück ist ein eigener Bildgegenstand.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      6245,
+      3470
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "34b-klosterkirche-berlin",
+    "plates": [
+      "34b",
+      "37b"
+    ],
+    "sites": [
+      "klosterkirche-berlin"
+    ],
+    "label": "Klosterkirche Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.412228,
+      52.518454
+    ],
+    "evidence": "Kirche und Grundriss des Grauen Klosters an der Klosterstraße. Auch die Innenansicht gehört zu dieser Kirche.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      6298,
+      3514
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "35a-johanniskirche-moabit",
+    "plates": [
+      "35a"
+    ],
+    "sites": [
+      "johanniskirche-moabit"
+    ],
+    "label": "Johanniskirche Moabit",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.349514,
+      52.524697
+    ],
+    "evidence": "Kirche in Alt-Moabit am Kleinen Tiergarten. Abgleich des Kirchenstandorts mit der Beschreibung des Bezirksamts.",
+    "sources": [
+      "https://www.berlin.de/ba-mitte/ueber-den-bezirk/sehenswertes/kirchen/artikel.1398889.php",
+      "https://www.wikidata.org/wiki/Q1698931"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "35b-schloss-schoenhausen",
+    "plates": [
+      "35b"
+    ],
+    "sites": [
+      "schloss-schoenhausen"
+    ],
+    "label": "Schloss Schönhausen",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.405556,
+      52.578333
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q681355"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "36a-muskows-caffe-garten",
+    "plates": [
+      "36a"
+    ],
+    "sites": [
+      "muskows-caffe-garten"
+    ],
+    "label": "Muskows Caffé-Garten",
+    "kind": "Bildgegenstand",
+    "precision": "Ungeklärt",
+    "status": "unresolved",
+    "coordinates": null,
+    "evidence": "Spiker setzt Muskows Garten zwischen das Charlottenburger Schloss und die Chaussee nach Spandau. Die Selter-Karte endet vor Charlottenburg. Eine sicher identifizierte Parzelle fehlt.",
+    "sources": [
+      "/36a/"
+    ],
+    "confidence": "offen"
+  },
+  {
+    "id": "36b-schlosstheater-charlottenburg",
+    "plates": [
+      "36b"
+    ],
+    "sites": [
+      "schlosstheater-charlottenburg"
+    ],
+    "label": "Schlosstheater Charlottenburg",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäudeflügel",
+    "status": "pending",
+    "coordinates": [
+      13.2911,
+      52.5214
+    ],
+    "evidence": "Spiker beschreibt den Anschluss an das Orangeriegebäude. Vorschlag für den Theaterflügel am westlichen Ende der Charlottenburger Schlossanlage.",
+    "sources": [
+      "https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09040610",
+      "https://www.spsg.de/schloesser-gaerten/masterplan/sip2-projekte/schloss-charlottenburg-schlossumgebung-instandsetzung-der-gartenanlage/"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "38a-berliner-bauakademie",
+    "plates": [
+      "38a"
+    ],
+    "sites": [
+      "berliner-bauakademie"
+    ],
+    "label": "Berliner Bauakademie",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.398839,
+      52.515878
+    ],
+    "evidence": "Der quadratische Bau ist als Bauacademie an der Schleusenbrücke eingezeichnet.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      4364,
+      4128
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "38b-neue-sternwarte-berlin",
+    "plates": [
+      "38b"
+    ],
+    "sites": [
+      "neue-sternwarte-berlin"
+    ],
+    "label": "Neue Sternwarte Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.392918,
+      52.503236
+    ],
+    "evidence": "Die neue Sternwarte erscheint als kreuzförmiger Bau im beschrifteten Sternwarten-Garten.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3540,
+      7055
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "39a-standbild-des-fuersten-leopold-von-anhalt-dessau",
+    "plates": [
+      "39a"
+    ],
+    "sites": [
+      "standbild-des-fuersten-leopold-von-anhalt-dessau"
+    ],
+    "label": "Standbild des Fürsten Leopold von Anhalt-Dessau",
+    "kind": "Bildgegenstand",
+    "precision": "Platz",
+    "status": "pending",
+    "coordinates": [
+      13.384042,
+      52.511716
+    ],
+    "evidence": "Spiker nennt die Versetzung vom Lustgarten auf den Wilhelmsplatz. Der Punkt bezeichnet den Platz im Zeitraum des Stichs. Die Position der einzelnen Statue bleibt zu prüfen.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      2230,
+      5110
+    ],
+    "confidence": "gering"
+  },
+  {
+    "id": "39b-bluecher-denkmal-berlin",
+    "plates": [
+      "39b"
+    ],
+    "sites": [
+      "bluecher-denkmal-berlin"
+    ],
+    "label": "Blücher-Denkmal Berlin",
+    "kind": "Bildgegenstand",
+    "precision": "Straßenabschnitt",
+    "status": "pending",
+    "coordinates": [
+      13.39547,
+      52.517137
+    ],
+    "evidence": "Spiker stellt die Statue in die Front zwischen Opernhaus und Prinzessinnenpalais. Vorschlag am historischen Straßenrand Unter den Linden.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      3872,
+      3842
+    ],
+    "confidence": "gering"
+  },
+  {
+    "id": "40a-glienicker-bruecke",
+    "plates": [
+      "40a"
+    ],
+    "sites": [
+      "glienicker-bruecke"
+    ],
+    "label": "Glienicker Brücke",
+    "kind": "Bildgegenstand",
+    "precision": "Brückenstelle",
+    "status": "pending",
+    "coordinates": [
+      13.090278,
+      52.413333
+    ],
+    "evidence": "Lage der historischen Havelquerung beim heutigen Nachfolgebau.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q694708"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "40b-schloss-glienicke",
+    "plates": [
+      "40b",
+      "43a"
+    ],
+    "sites": [
+      "schloss-glienicke"
+    ],
+    "label": "Schloss Glienicke",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0953,
+      52.4142
+    ],
+    "evidence": "Der Schlossstandort umfasst auch den abgebildeten Innenhof.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q301684"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "41a-treptow",
+    "plates": [
+      "41a"
+    ],
+    "sites": [
+      "treptow"
+    ],
+    "label": "Gasthaus Böhm · Treptow",
+    "kind": "Bildgegenstand",
+    "precision": "Grundstück",
+    "status": "pending",
+    "coordinates": [
+      13.477615,
+      52.487518
+    ],
+    "evidence": "Spiker zeigt das Etablissement Böhm am Ufer. Der Bezirk beschreibt das heutige Haus Zenner als Nachfolger des Gasthauses.",
+    "sources": [
+      "https://www.berlin.de/ba-treptow-koepenick/ueber-den-bezirk/treptower-park/artikel.541823.php",
+      "https://www.wikidata.org/wiki/Q61769681"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "41b-stralow",
+    "plates": [
+      "41b"
+    ],
+    "sites": [
+      "stralow"
+    ],
+    "label": "Historisches Dorf Stralow",
+    "kind": "Bildgegenstand",
+    "precision": "Siedlung",
+    "status": "pending",
+    "coordinates": [
+      13.4792,
+      52.4911
+    ],
+    "evidence": "Spiker beschreibt das Fischerdorf auf der Halbinsel und die Kirche jenseits der Häuser. Die Kirchengelände-Koordinate dient der Orientierung im Dorfgebiet.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1244746"
+    ],
+    "confidence": "gering"
+  },
+  {
+    "id": "42a-marmorpalais",
+    "plates": [
+      "42a"
+    ],
+    "sites": [
+      "marmorpalais"
+    ],
+    "label": "Marmorpalais",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.06975,
+      52.412672
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q573662"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "42b-garnisonkirche-potsdam",
+    "plates": [
+      "42b"
+    ],
+    "sites": [
+      "garnisonkirche-potsdam"
+    ],
+    "label": "Garnisonkirche Potsdam",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0536,
+      52.3958
+    ],
+    "evidence": "Historischer Kirchenstandort in Potsdam. Der Stich zeigt den Vorgänger des heutigen Wiederaufbaus.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q314088"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "43b-koenigliches-schauspielhaus-potsdam",
+    "plates": [
+      "43b"
+    ],
+    "sites": [
+      "koenigliches-schauspielhaus-potsdam"
+    ],
+    "label": "Königliches Schauspielhaus Potsdam",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0654,
+      52.3987
+    ],
+    "evidence": "Punkt des früheren Schauspielhauses. Spiker nennt die Häuser Nr. 8 und 9 am Kanal bei der Berliner Brücke.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1629292"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "44a-potsdamer-stadtschloss",
+    "plates": [
+      "44a"
+    ],
+    "sites": [
+      "potsdamer-stadtschloss"
+    ],
+    "label": "Potsdamer Stadtschloss",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.060556,
+      52.394722
+    ],
+    "evidence": "Die Tafel zeigt den historischen Palast am Alten Markt. Die Koordinate bezeichnet den Standort des Schlosses.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q527260"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "44b-schloss-charlottenhof",
+    "plates": [
+      "44b"
+    ],
+    "sites": [
+      "schloss-charlottenhof"
+    ],
+    "label": "Schloss Charlottenhof",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0259,
+      52.3955
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q674963"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "45a-berliner-boerse",
+    "plates": [
+      "45a"
+    ],
+    "sites": [
+      "berliner-boerse"
+    ],
+    "label": "Berliner Börse",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.400003,
+      52.519791
+    ],
+    "evidence": "Selter zeigt die Börse südöstlich der Friedrichsbrücke am Lustgarten-Ufer. Spiker nennt das Grundstück der früheren Grotte.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      4522,
+      3223
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "45b-berliner-nikolaikirche",
+    "plates": [
+      "45b"
+    ],
+    "sites": [
+      "berliner-nikolaikirche"
+    ],
+    "label": "Berliner Nikolaikirche",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.40758,
+      52.516802
+    ],
+    "evidence": "Weitere Ansicht desselben Bauwerks. Übernahme des vorhandenen Kartenpunkts der Tafel 01b für die Zuordnung; der genaue Aufnahmestandpunkt ist offen.",
+    "sources": [
+      "/01b/"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "46a-schloss-babelsberg",
+    "plates": [
+      "46a"
+    ],
+    "sites": [
+      "schloss-babelsberg"
+    ],
+    "label": "Schloss Babelsberg",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0933,
+      52.4076
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q702477"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "46b-gaertnerhaus-zu-charlottenhof",
+    "plates": [
+      "46b"
+    ],
+    "sites": [
+      "gaertnerhaus-zu-charlottenhof"
+    ],
+    "label": "Gärtnerhaus zu Charlottenhof",
+    "kind": "Bildgegenstand",
+    "precision": "Anlage",
+    "status": "pending",
+    "coordinates": [
+      13.028333,
+      52.397778
+    ],
+    "evidence": "Das Gärtnerhaus gehört zum Ensemble der Römischen Bäder. Der Punkt bezeichnet die Anlage am Maschinenteich.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q314898",
+      "https://www.spsg.de/schloesser-gaerten/masterplan/sip2-projekte/roemische-baeder-gesamtsanierung"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "47a-altes-rathaus-potsdam",
+    "plates": [
+      "47a"
+    ],
+    "sites": [
+      "altes-rathaus-potsdam"
+    ],
+    "label": "Altes Rathaus Potsdam",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0619,
+      52.3958
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q322512"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "47b-pfaueninsel",
+    "plates": [
+      "47b"
+    ],
+    "sites": [
+      "pfaueninsel"
+    ],
+    "label": "Schloss auf der Pfaueninsel",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.1197,
+      52.4308
+    ],
+    "evidence": "Der Text identifiziert das dargestellte Landhaus mit zwei Türmen. Markiert ist das Schloss auf der Insel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1229920"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "48a-nikolaikirche-potsdam",
+    "plates": [
+      "48a"
+    ],
+    "sites": [
+      "nikolaikirche-potsdam"
+    ],
+    "label": "Nikolaikirche Potsdam",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.0608,
+      52.3963
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q573737"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "48b-alexander-newski-kirche-potsdam",
+    "plates": [
+      "48b"
+    ],
+    "sites": [
+      "alexander-newski-kirche-potsdam"
+    ],
+    "label": "Alexander-Newski-Kirche Potsdam",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.057717,
+      52.415183
+    ],
+    "evidence": "Anhöhe mit der Alexander-Newski-Kirche, oberhalb der russischen Kolonie.",
+    "sources": [
+      "https://www.potsdam.de/de/content/russische-kirche-des-heiligen-alexander-newski",
+      "https://www.wikidata.org/wiki/Q464437"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "49a-danziger-haus",
+    "plates": [
+      "49a"
+    ],
+    "sites": [
+      "danziger-haus"
+    ],
+    "label": "Danziger Haus",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.127995,
+      52.434316
+    ],
+    "evidence": "Das Danziger Haus ist das umgebaute Kavaliershaus auf der Pfaueninsel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q111751083",
+      "https://www.spsg.de/fileadmin/user_upload/pdf/SPSG_Flyer_Pfaueninsel_2025_web.pdf"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "49b-schloss-sanssouci",
+    "plates": [
+      "49b",
+      "51b"
+    ],
+    "sites": [
+      "schloss-sanssouci"
+    ],
+    "label": "Schloss Sanssouci",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.038626,
+      52.403257
+    ],
+    "evidence": "Beide Tafeln zeigen Schloss Sanssouci und sein Umfeld.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q151330"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "50a-potsdam",
+    "plates": [
+      "50a"
+    ],
+    "sites": [
+      "potsdam"
+    ],
+    "label": "Pfingstberg · Blick auf Potsdam",
+    "kind": "Blickstandort",
+    "precision": "Anhöhe",
+    "status": "pending",
+    "coordinates": [
+      13.059,
+      52.4187
+    ],
+    "evidence": "Spiker nennt den Pfingstberg ausdrücklich als Standort des Panoramas. Die genaue Position auf der Anhöhe ist offen.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1703836"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "50b-russische-kolonie-alexandrowka",
+    "plates": [
+      "50b"
+    ],
+    "sites": [
+      "russische-kolonie-alexandrowka"
+    ],
+    "label": "Russische Kolonie Alexandrowka",
+    "kind": "Bildgegenstand",
+    "precision": "Siedlung",
+    "status": "pending",
+    "coordinates": [
+      13.05694,
+      52.41056
+    ],
+    "evidence": "Lage der russischen Kolonie als Siedlung. Ein einzelnes Haus ist auf der Tafel nicht sicher bestimmt.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q622264",
+      "https://www.potsdam.de/de/russische-kolonie-alexandrowka"
+    ],
+    "confidence": "mittel"
+  },
+  {
+    "id": "51a-neues-palais-potsdam",
+    "plates": [
+      "51a"
+    ],
+    "sites": [
+      "neues-palais-potsdam"
+    ],
+    "label": "Neues Palais Potsdam",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.01603,
+      52.401301
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q677383"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "52a-palais-des-prinzen-wilhelm",
+    "plates": [
+      "52a"
+    ],
+    "sites": [
+      "palais-des-prinzen-wilhelm"
+    ],
+    "label": "Palais des Prinzen Wilhelm",
+    "kind": "Bildgegenstand",
+    "precision": "Gebäude",
+    "status": "pending",
+    "coordinates": [
+      13.3928,
+      52.5169
+    ],
+    "evidence": "Koordinate des namentlich identifizierten Bauwerks in Wikidata, abgeglichen mit dem Bildgegenstand der Tafel.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q439297"
+    ],
+    "confidence": "hoch"
+  },
+  {
+    "id": "52b-gewerbe-institut",
+    "plates": [
+      "52b"
+    ],
+    "sites": [
+      "gewerbe-institut"
+    ],
+    "label": "Gewerbe-Institut",
+    "kind": "Bildgegenstand",
+    "precision": "Grundstück",
+    "status": "pending",
+    "coordinates": [
+      13.410325,
+      52.518895
+    ],
+    "evidence": "Selter beschriftet den Bau an der Klosterstraße als Gewerbe-Institut. Spiker nennt Nr. 36 und den benachbarten Anbau.",
+    "sources": [
+      "https://annotations.allmaps.org/images/95a8926e852a86ab"
+    ],
+    "pixel": [
+      6021,
+      3415
+    ],
+    "confidence": "mittel"
+  }
+]

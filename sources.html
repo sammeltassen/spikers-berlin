@@ -1,0 +1,69 @@
+---
+layout: default
+title: Sources
+permalink: /sources/
+lang: en
+---
+{% capture outline %}
+  <a href="#editions">Digital editions</a>
+  <a href="#index">Search the index</a>
+  {% for group in site.data.source_groups %}
+    {% unless group.scans %}
+      <a href="#{{ group.id }}"><span>{{ group.title }}</span><span data-source-count>{{ group.records.size }}</span></a>
+    {% endunless %}
+  {% endfor %}
+  <ul>
+    <li><a href="#subscribers">Subscribers</a>
+      <ul>
+        {% for group in site.data.source_groups %}
+          {% if group.scans %}
+            <li><a href="#{{ group.id }}"><span>{{ group.title }}</span><span data-source-count>{{ group.records.size }}</span></a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </li>
+  </ul>
+{% endcapture %}
+{% capture controls %}
+  <nav class="versions languages" aria-label="Index language">
+    <a href="{{ '/sources/' | relative_url }}" hreflang="en" aria-current="page">English</a>
+    <a href="{{ '/sources/?lang=de' | relative_url }}" hreflang="de">German</a>
+  </nav>
+{% endcapture %}
+{% capture tools %}{% include sammeltassen/record-tools.html controls=controls %}{% endcapture %}
+<div class="se-reader">
+  {% include sammeltassen/contents.html tools=tools outline=outline %}
+  <article class="se-body register" data-se-sources
+           data-source-fields="summary, .aliases, .source-links a:not(.permalink, .reader-link)">
+    <h1>Sources</h1>
+    <section id="editions">
+      <h2>Digital editions</h2>
+      <p>The transcription and translation follow the <a href="https://digital.zlb.de/viewer/metadata/15818591/300/">Zentral- und Landesbibliothek Berlin copy</a> of <a href="{{ '/about/#edition' | relative_url }}">the 1833 edition</a>. The individual engravings come from the Staatsbibliothek zu Berlin, Kartenabteilung, Kart. Y 44237.</p>
+      {% assign spiker_manifest = 'https://digital.zlb.de/viewer/api/v2/records/15818591/manifest/' %}
+      <p class="reference-links edition-actions">
+        {% include publication-link.html title="Berlin und seine Umgebungen im neunzehnten Jahrhundert" label="ZLB" url="https://digital.zlb.de/viewer/image/15818591/1/" manifest=spiker_manifest %}
+        <a href="{{ spiker_manifest }}">ZLB IIIF manifest</a>
+        <a href="https://babel.hathitrust.org/cgi/pt?id=pst.000024021944">HathiTrust copy</a>
+      </p>
+    </section>
+    <section id="index">
+      <h2>Index</h2>
+      <p>Open a work in <a href="#literature">Literature</a> to find digital editions and the passages that cite it. Other entries list names, variant spellings, authority records and references in the book.</p>
+      {% include sammeltassen/source-search.html placeholder="Search names, titles and places…" %}
+    </section>
+    {% for group in site.data.source_groups %}
+    {% if group.id == 'register-1' %}<section id="subscribers" data-source-branch><h2>Subscribers</h2>{% endif %}
+    <section class="source-group" id="{{ group.id }}">
+      {% if group.scans %}
+        <h3 id="{{ group.id }}-text">{{ group.title }}</h3>
+        <p class="reference-links register-scans">
+          ZLB · {% for scan in group.scans %}<a href="https://digital.zlb.de/viewer/image/15818591/{{ scan }}/">Scan {{ scan }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+        </p>
+      {% else %}<h2>{{ group.title }}</h2>{% endif %}
+      {% for record in group.records %}{% include source-entry.html %}{% endfor %}
+    </section>
+    {% if forloop.last and group.scans %}</section>{% endif %}
+    {% endfor %}
+  </article>
+</div>
+<script defer src="{{ '/assets/source-language.js' | relative_url }}"></script>

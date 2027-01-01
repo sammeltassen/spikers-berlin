@@ -1,0 +1,6 @@
+{% if page.de_url %}
+  <nav class="versions languages" aria-label="Plate language">
+    <a href="{{ page.en_url | relative_url }}" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>English</a>
+    <a href="{{ page.de_url | relative_url }}" hreflang="de"{% if page.lang == 'de' %} aria-current="page"{% endif %}>German</a>
+  </nav>
+{% endif %}

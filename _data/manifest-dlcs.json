@@ -1,0 +1,91 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0",
+  "@type": "sc:Manifest",
+  "metadata": [
+    {
+      "label": "origin",
+      "value": "https://webdata.tudelft.nl/staff-umbrella/digitalcollections/_inbox/temp/Selter,%20Jean%20Chretien%20-%20Grundriss%20von%20Berlin%20(1846).png"
+    }
+  ],
+  "sequences": [
+    {
+      "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0/sequence/s0",
+      "@type": "sc:Sequence",
+      "label": "Sequence 0",
+      "viewingHint": "paged",
+      "canvases": [
+        {
+          "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0/canvas/c0",
+          "@type": "sc:Canvas",
+          "label": "Image",
+          "thumbnail": {
+            "@id": "https://dlc.services/thumbs/7/21/00124150-9b59-41b9-a007-58b8035529e0/full/100,73/0/default.jpg",
+            "@type": "dctypes:Image",
+            "service": {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://dlc.services/thumbs/7/21/00124150-9b59-41b9-a007-58b8035529e0",
+              "profile": [
+                "http://iiif.io/api/image/2/level0.json",
+                {
+                  "formats": [
+                    "jpg"
+                  ],
+                  "qualities": [
+                    "color"
+                  ],
+                  "supports": [
+                    "sizeByWhListed"
+                  ]
+                }
+              ],
+              "width": 1024,
+              "height": 749,
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 749
+                },
+                {
+                  "width": 400,
+                  "height": 293
+                },
+                {
+                  "width": 200,
+                  "height": 146
+                },
+                {
+                  "width": 100,
+                  "height": 73
+                }
+              ]
+            }
+          },
+          "height": 8986,
+          "width": 12284,
+          "images": [
+            {
+              "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0/imageanno/0",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0/full/1024,749/0/default.jpg",
+                "@type": "dctypes:Image",
+                "height": 8986,
+                "width": 12284,
+                "service": {
+                  "@id": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0",
+                  "protocol": "http://iiif.io/api/image",
+                  "height": 8986,
+                  "width": 12284,
+                  "profile": "http://iiif.io/api/image/2/level1.json"
+                }
+              },
+              "on": "https://dlc.services/iiif-img/7/21/00124150-9b59-41b9-a007-58b8035529e0/canvas/c0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
