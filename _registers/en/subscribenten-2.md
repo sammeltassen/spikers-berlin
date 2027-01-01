@@ -1,4 +1,6 @@
 ---
+register: 2
+lang: en
 title: "Second List of Subscribers"
 ---
 

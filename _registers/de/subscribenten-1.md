@@ -1,8 +1,7 @@
 ---
-layout: page
-title: Erstes Verzeichniss der Subscribenten
+register: 1
 lang: de
-permalink: /edition/subscribenten-1/
+title: Erstes Verzeichniss der Subscribenten
 source_canvases:
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/11/canvas/
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/12/canvas/

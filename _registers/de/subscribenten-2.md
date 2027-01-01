@@ -1,8 +1,7 @@
 ---
-layout: page
-title: Zweites Verzeichniss der Subscribenten
+register: 2
 lang: de
-permalink: /edition/subscribenten-2/
+title: Zweites Verzeichniss der Subscribenten
 source_canvases:
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/15/canvas/
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/16/canvas/

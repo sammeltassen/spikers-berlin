@@ -1,4 +1,6 @@
 ---
+register: 1
+lang: en
 title: "First List of Subscribers"
 ---
 

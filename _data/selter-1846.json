@@ -1,0 +1,133 @@
+{
+  "id": "https://annotations.allmaps.org/images/95a8926e852a86ab",
+  "type": "AnnotationPage",
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "items": [
+    {
+      "id": "https://annotations.allmaps.org/maps/edbc59072866f077",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-11-28T15:16:25.692Z",
+      "modified": "2026-11-28T15:16:25.692Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://sammeltassen.nl/iiif-images/zlb/1846-selter-grundriss-von-berlin-15453856",
+          "type": "ImageService2",
+          "height": 8986,
+          "width": 12192
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"12192\" height=\"8986\"><polygon points=\"504,478 522,8143 2486,8131 2490,8553 11669,8563 11650,492\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3383,
+                8039
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.391773917451134,
+                52.49896423701745
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4296,
+                3382
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.398459067391542,
+                52.51904527975276
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1600,
+                4162
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.37979506814787,
+                52.51585961923223
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5667,
+                3864
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.40782067358168,
+                52.51701699278945
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1608,
+                5607
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.37967131110389,
+                52.509610865200585
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/edbc59072866f077",
+          "version": "https://annotations.allmaps.org/maps/edbc59072866f077@2d674f87cd289023",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/95a8926e852a86ab",
+            "version": "https://annotations.allmaps.org/images/95a8926e852a86ab@0fe48926794c8c9b",
+            "canvases": []
+          },
+          "scale": 2.105157,
+          "area": 20117417.66
+        }
+      }
+    }
+  ]
+}

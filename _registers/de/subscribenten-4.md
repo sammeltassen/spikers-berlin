@@ -1,8 +1,7 @@
 ---
-layout: page
-title: Viertes Verzeichniss der Subscribenten
+register: 4
 lang: de
-permalink: /edition/subscribenten-4/
+title: Viertes Verzeichniss der Subscribenten
 source_canvases:
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/25/canvas/
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/26/canvas/

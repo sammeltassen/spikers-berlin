@@ -1,8 +1,7 @@
 ---
-layout: page
-title: Drittes Verzeichniss der Subscribenten
+register: 3
 lang: de
-permalink: /edition/subscribenten-3/
+title: Drittes Verzeichniss der Subscribenten
 source_canvases:
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/19/canvas/
 - https://digital.zlb.de/viewer/api/v2/records/15818591/pages/20/canvas/

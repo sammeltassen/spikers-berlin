@@ -1,5 +1,9 @@
 de:
   source: Editionsnachweis
+  metadata: Angaben zum Blatt
+  number: Blatt
+  area: Gebiet
+  status: Transkriptionsstand
   heading: Überschrift im Druck
   subjects: Bildgegenstand
   author: Text
@@ -22,6 +26,11 @@ de:
   mentions: Fundstellen
 en:
   source: Sources
+  metadata: Plate information
+  number: Plate
+  german_title: German title
+  area: Area
+  status: Transcription status
   heading: Printed heading in translation
   subjects: Subject
   author: Text
@@ -43,6 +52,7 @@ en:
   variants: Name forms in the German text
   mentions: References
   types:
+    Literatur: Literature
     Begriff: Term
     Bauwerk: Structure
     Ort: Place
