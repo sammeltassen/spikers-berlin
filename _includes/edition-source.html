@@ -18,11 +18,14 @@
         <td>
           {%- for entry in row.links -%}
             {%- capture query -%}/?{{ row.facet }}={{ entry.value | url_encode }}{% if page.lang == 'de' %}&lang=de{% endif %}{%- endcapture -%}
+            {%- capture plate_action -%}
+              {% if page.lang == 'de' %}{{ entry.count }} {% if entry.count == 1 %}Blatt{% else %}Blätter{% endif %} anzeigen{% else %}View {{ entry.count }} {% if entry.count == 1 %}plate{% else %}plates{% endif %}{% endif %}
+            {%- endcapture -%}
             {%- capture tip -%}
               {% if entry.dates %}{{ entry.dates }} · {% endif %}{% if entry.description and entry.description != "" %}{{ entry.description | markdownify | strip_html | strip }} {% endif %}
-              {% if page.lang == 'de' %}{{ entry.count }} {% if entry.count == 1 %}Blatt{% else %}Blätter{% endif %} anzeigen.{% else %}View {{ entry.count }} {% if entry.count == 1 %}plate{% else %}plates{% endif %}.{% endif %}
+              {{ plate_action }}.
             {%- endcapture -%}
-            <span class="plate-search">{% include sammeltassen/tooltip.html label=entry.name text=tip href=query %}</span><noscript>{% if entry.source %}<a href="{{ entry.source | relative_url | escape }}">{{ entry.name | escape }}</a>{% else %}{{ entry.name | escape }}{% endif %}</noscript>
+            <span class="plate-search">{% include sammeltassen/tooltip.html label=entry.name text=tip href=query action=plate_action %}</span><noscript>{% if entry.source %}<a href="{{ entry.source | relative_url | escape }}">{{ entry.name | escape }}</a>{% else %}{{ entry.name | escape }}{% endif %}</noscript>
             {%- unless forloop.last %} · {% endunless -%}
           {%- endfor -%}
         </td>
