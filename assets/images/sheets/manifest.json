@@ -1,0 +1,42 @@
+---
+layout: null
+---
+{% assign manifest = page.url | absolute_url %}
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "{{ manifest }}",
+  "type": "Manifest",
+  "label": { "de": ["Berlin und seine Umgebungen im neunzehnten Jahrhundert"], "en": ["Berlin and its surroundings in the nineteenth century"] },
+  "requiredStatement": {
+    "label": { "en": ["Source"], "de": ["Quelle"] },
+    "value": { "none": ["Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Kartenabteilung. Inv. Nr. Kart. Y 44237"] }
+  },
+  "items": [
+    {% for sheet in site.data.sheets %}
+    {% assign file = sheet.id | append: '.jpg' %}
+    {% assign canvas = manifest | append: '#sheet-' | append: sheet.id %}
+    {
+      "id": "{{ canvas }}", "type": "Canvas",
+      "label": {% if sheet.id == '00' %}{ "en": ["Title page · 00a"], "de": ["Titelblatt · 00a"] }{% else %}{ "none": ["{{ sheet.id }}a · {{ sheet.id }}b"] }{% endif %},
+      "width": {{ sheet.width }}, "height": {{ sheet.height }},
+      "thumbnail": [{
+        "id": "{{ '/assets/images/sheet-thumbs/' | append: file | absolute_url }}",
+        "type": "Image", "format": "image/jpeg",
+        "width": 320, "height": {{ sheet.height | times: 320.0 | divided_by: sheet.width | round }}
+      }],
+      "items": [{
+        "id": "{{ canvas }}-page", "type": "AnnotationPage",
+        "items": [{
+          "id": "{{ canvas }}-painting", "type": "Annotation",
+          "motivation": "painting", "target": "{{ canvas }}",
+          "body": {
+            "id": "{{ '/assets/images/sheets/' | append: file | absolute_url }}",
+            "type": "Image", "format": "image/jpeg",
+            "width": {{ sheet.width }}, "height": {{ sheet.height }}
+          }
+        }]
+      }]
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}

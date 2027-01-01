@@ -1,0 +1,21 @@
+---
+layout: null
+years: [1809, 1810, 1811, 1813, 1814, 1816, 1817, 1818, 1820]
+---
+{% comment %}The ZLB collection labels every volume “Band”. Display the years from its record identifiers in the viewer.{% endcomment %}
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": {{ page.url | absolute_url | jsonify }},
+  "type": "Collection",
+  "label": { "none": ["Friedrich Wadzeck · Berlinisches Wochenblatt"] },
+  "seeAlso": [{ "id": "https://digital.zlb.de/viewer/api/v2/records/34088715/manifest/", "type": "Dataset", "format": "application/ld+json" }],
+  "items": [
+    {% for year in page.years %}
+    {
+      "id": "https://digital.zlb.de/viewer/api/v2/records/34088715_{{ year }}/manifest/",
+      "type": "Manifest",
+      "label": { "none": ["{{ year }}"] }
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
