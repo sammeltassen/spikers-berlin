@@ -1,6 +1,11 @@
 <title>{% unless page.url == '/' %}{{ page.title | escape }} · {% endunless %}{{ site.title }}</title>
 <meta name="description" content="{{ site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.plate_id %}
+  {% assign plate_description = page.plate_caption | escape | edition_links | strip_html %}
+  {% include sammeltassen/social-preview.html image=page.image width=page.plate_width height=page.plate_height
+     max_edge=1600 description=plate_description alt=plate_description %}
+{% endif %}
 {% if page.de_url %}
 <link rel="alternate" hreflang="de" href="{{ page.de_url | absolute_url }}">
 <link rel="alternate" hreflang="en" href="{{ page.en_url | absolute_url }}">

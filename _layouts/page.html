@@ -47,15 +47,9 @@ layout: default
         {% assign plate = sheet.plates[page.plate_id] %}
         {% assign scan = number | plus: 1 %}
         {% assign original = '/assets/images/sheets/' | append: sheet.id | append: '.jpg' %}
-        {% assign width = plate.region[2] %}
-        {% assign height = plate.region[3] %}
-        {% if sheet.turn == 'right' %}
-          {% assign width = plate.region[3] %}
-          {% assign height = plate.region[2] %}
-        {% endif %}
         {% include sammeltassen/viewer.html image=page.image title=page.title alt=alt
            original=original manifest="/assets/images/sheets/manifest.json" scan=scan region=plate.region turn=sheet.turn
-           width=width height=height %}
+           width=page.plate_width height=page.plate_height %}
       {% else %}
         {% include sammeltassen/viewer.html image=page.image title=page.title alt=alt %}
       {% endif %}

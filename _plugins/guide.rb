@@ -146,6 +146,11 @@ module SpikerEdition
       [originals, originals.map { |doc| translations.fetch(doc.data.fetch("plate_id")) }].each do |views|
         cards = views.map { |view| view.data.slice("title", "thumb").merge("url" => view.url) }
         views.each_with_index do |view, i|
+          id = view.data.fetch("plate_id")
+          sheet = site.data.fetch("sheets").fetch(id[0, 2].to_i)
+          dimensions = sheet.fetch("plates").fetch(id).fetch("region").last(2)
+          dimensions.reverse! if sheet["turn"] == "right"
+          view.data["plate_width"], view.data["plate_height"] = dimensions
           view.data["position"] = i + 1
           view.data["previous_view"] = views[i - 1].url if i.positive?
           view.data["next_view"] = views[i + 1]&.url

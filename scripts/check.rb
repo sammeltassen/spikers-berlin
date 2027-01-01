@@ -157,6 +157,14 @@ plates.each_with_index do |plate, index|
       [field, value]
     end
     failures << "#{path}: wrong plate filters" unless linked.sort == expected.sort && !linked.empty?
+    head = html.partition("</head>").first
+    preview = "#{base}/assets/images/spiker/#{id}.jpg"
+    images = head.scan(/<meta (?:property="og:image"|name="twitter:image") content="([^"]+)"/).flatten
+    title = CGI.escapeHTML(plate.fetch(lang == "de" ? "title_de" : "title"))
+    failures << "#{path}: wrong social preview" unless images.size == 2 && images.uniq.one? &&
+      URI.parse(images.first).path == preview && head.include?(%Q(property="og:title" content="#{title}")) &&
+      head.include?(%Q(name="twitter:title" content="#{title}")) &&
+      head.scan(/(?:og|twitter):image:alt" content="[^"]+"/).size == 2 && !head.include?("[[")
     failures << "#{path}: missing preview" unless html.include?(%Q(<img src="#{base}/assets/images/spiker/#{id}.jpg"))
     viewer = html[/<a [^>]*data-se-viewer=[^>]*>/].to_s.scan(/([\w-]+)="([^"]*)"/).to_h
     unless viewer["href"] == "#{base}/assets/images/sheets/#{sheet['id']}.jpg" &&
