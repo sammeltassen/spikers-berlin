@@ -14,19 +14,26 @@ module SpikerEdition
       english.data.update(urls).update("lang" => "en")
     end
 
-    def self.prepare(site, originals, entities)
+    def self.prepare(site, originals, entities, registers)
       sources = originals.to_h { |doc| ["/en#{doc.url}", doc] }
-      entries = {}
       site.collections.fetch("translations").docs.each do |english|
         german = sources.delete(english.url) or raise "No unique German source for #{english.path}"
         check_translation(german, english)
         english.data.update(german.data.slice(*SHARED))
+        english.data["de_title"] = german.data.fetch("title")
+        english.data["de_subtitle"] = german.data["subtitle"]
         pair(german, english)
-        if german.url.start_with?("/edition/subscribenten-")
-          collect_entries(english, entries)
-        end
       end
       raise "Missing translations: #{sources.keys.join(', ')}" unless sources.empty?
+
+      entries = {}
+      lists = registers.fetch("de").to_h { |list| [list.data.fetch("register"), list] }
+      registers.fetch("en").each do |list|
+        original = lists.delete(list.data.fetch("register")) or raise "No unique German source for #{list.path}"
+        check_translation(original, list)
+        collect_entries(list, entries)
+      end
+      raise "Missing translated registers: #{lists.keys.join(', ')}" unless lists.empty?
 
       # Derive the parallel pages from the same authority records, so an
       # identifier, attribution or biographical date is maintained only once.

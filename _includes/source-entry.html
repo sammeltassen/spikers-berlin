@@ -1,0 +1,48 @@
+<details class="source" id="source-{{ record.key }}">
+  <summary>
+    <span>
+      {%- if record.title == record.title_en -%}{{ record.title | escape }}
+      {%- else -%}<span data-version="en" lang="en">{{ record.title_en | escape }}</span><span data-version="de" lang="de">{{ record.title | escape }}</span>{%- endif -%}
+      {% if record.birth_year and record.death_year %} <small>{{ record.birth_year }}–{{ record.death_year }}</small>
+      {% elsif record.birth_year %}<small>b. {{ record.birth_year }}</small>
+      {% elsif record.death_year %}<small>d. {{ record.death_year }}</small>{% endif %}
+      {% if record.citation %}<span class="source-byline">{{ record.citation | escape }}</span>{% endif %}
+    </span>
+  </summary>
+  <div class="source-notes">
+    {% unless record.citation %}<p class="source-type"><span data-version="en" lang="en">{{ site.data.edition_labels.en.types[record.entity_type] | default: record.entity_type | escape }}</span><span data-version="de" lang="de">{{ record.entity_type | escape }}</span></p>{% endunless %}
+    {% if record.description_en != "" %}<div data-version="en" lang="en">{{ record.description_en | edition_links: "en" | markdownify }}</div>{% endif %}
+    {% if record.description != "" %}<div data-version="de" lang="de">{{ record.description | edition_links: "de" | markdownify }}</div>{% endif %}
+    {% if record.aliases.size > 0 %}<p class="aliases" lang="de">{{ record.aliases | join: ' · ' | escape }}</p>{% endif %}
+    <div class="source-links">
+      {% for edition in record.editions %}
+        {% if edition.manifest %}
+          <div class="edition-actions">
+            {% include publication-link.html title=record.title label=edition.label url=edition.url manifest=edition.manifest scan=edition.scan collection=edition.collection %}
+            <a href="{{ edition.url | escape }}">{{ edition.label | escape }}</a>
+          </div>
+        {% else %}
+          <a href="{{ edition.url | escape }}">{{ edition.label | escape }}</a>
+        {% endif %}
+      {% endfor %}
+      {% if record.wikidata %}<a href="https://www.wikidata.org/wiki/{{ record.wikidata }}">Wikidata {{ record.wikidata }}</a>{% endif %}
+      {% if record.gnd %}<a href="https://d-nb.info/gnd/{{ record.gnd }}">GND {{ record.gnd }}</a>{% endif %}
+      {% if record.berlin_monument_id %}<a href="https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr={{ record.berlin_monument_id }}">Denkmaldatenbank {{ record.berlin_monument_id }}</a>{% endif %}
+      {% if record.scan %}<a href="https://digital.zlb.de/viewer/image/15818591/{{ record.scan }}/">ZLB · Scan {{ record.scan }}</a>{% endif %}
+      <a class="permalink" href="#source-{{ record.key }}">Permalink</a>
+    </div>
+    {% for language in site.data.edition_labels %}
+      {% assign lang = language.first %}{% assign labels = language.last %}
+      {% assign mentions = record.mentions %}{% if lang == 'en' %}{% assign mentions = record.mentions_en %}{% endif %}
+      <div data-version="{{ lang }}" lang="{{ lang }}">
+        {% if record.refers_to %}<p>{{ labels.identified }} · {{ record.refers_to | edition_links: lang }}</p>{% endif %}
+        {% if record.located_in %}<p>{{ labels.location }} · {{ record.located_in | edition_links: lang }}</p>{% endif %}
+        {% if record.original_architect %}<p>{{ labels.design }} · {{ record.original_architect | edition_links: lang }}</p>{% endif %}
+        {% if record.commissioned_by %}<p>{{ labels.patron }} · {{ record.commissioned_by | edition_links: lang }}</p>{% endif %}
+        {% if mentions.size > 0 %}
+        <p class="references"><span>{{ labels.mentions }}</span> · {% for mention in mentions %}<a href="{{ mention.url | relative_url }}">{{ mention.title | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</details>

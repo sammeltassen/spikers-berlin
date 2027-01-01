@@ -1,0 +1,59 @@
+/* Leave toolbar spacing, sticky controls, animation and colours to the shared theme. */
+@media (min-width:53.01rem) and (max-width:60rem) {
+  .site-links { gap: 1.15rem }
+}
+
+.related a, .versions a { display: block; text-decoration: none }
+.related img { display: block; width: 100%; height: auto }
+.related a:is(:hover,:focus-visible) { text-decoration: var(--title-underline); text-underline-offset: .19em }
+
+.se-body :is(h2,h3) { margin-block: 1.4em .5em }
+.se-body h4 { font: 1.05rem/1.45 var(--ui); margin: 1.5em 0 .45rem }
+.se-body header { margin-bottom: 1.65rem }
+.se-body .label, .byline, .subtitle { color: var(--secondary); margin-bottom: .35rem }
+.subtitle, .byline { margin-top: .65rem }
+.byline, .reference-links, .references, .related, .aliases, .source-type { font: var(--meta)/1.55 var(--ui) }
+.facsimile { margin: 2.1rem 0 }
+.facsimile img { display: block; width: auto; max-height: 65svh; object-fit: contain; object-position: left }
+.title-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.4em }
+.title-pages .scan { aspect-ratio: 2168 / 2972; background: white }
+.title-pages img { display: block; width: 100%; height: 100%; object-fit: contain }
+.title-pages figcaption { margin-top: .55rem }
+.title-pages figcaption a { white-space: nowrap }
+
+.se-body p + p { margin-top: .85em }
+.transcription { text-wrap: pretty }
+.transcription :is(ul,ol), .footnotes ol { padding-left: 1.2em; margin: .8em 0 }
+.transcription li + li { margin-top: .35rem }
+.transcription blockquote { margin: 1.25em 0 1.25em 1.5em }
+.transcription table {
+  width: 100%; border-collapse: collapse; margin-block: 1rem;
+  font: var(--meta)/1.45 var(--ui); font-variant-numeric: tabular-nums;
+}
+.transcription th { text-align: left; font-weight: 500; color: var(--secondary) }
+.transcription td { padding-block: .2em; vertical-align: baseline }
+.transcription td:last-child { padding-left: .75rem; min-width: 4.5rem; font-variant-numeric: tabular-nums }
+.transcription sup { line-height: 0; font-size: .73em }
+.footnotes hr { display: none }
+html:not(.js) #evidence .plate-search { display: none }
+#evidence .se-metadata { margin-top: .75rem }
+.related { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.3rem }
+.related img { margin-bottom: .55rem }
+@media (max-width:36rem) {
+  .related { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem }
+}
+
+/* The index remains readable and linkable without JavaScript. */
+.register[data-language=en] [data-version=de], .register[data-language=de] [data-version=en] { display: none }
+.register:not([data-language]) :is(summary,.source-type) [data-version=de]::before { content: " · " }
+.source small { white-space: nowrap; display: inline-block }
+#main .se-reader .se-body a[id^="cite-"] { scroll-margin-top: calc(var(--pin) + var(--strip) + 4rem) }
+.edition-actions { flex-basis: 100%; display: flex; align-items: center; flex-wrap: wrap; gap: .2rem 1.15rem }
+.edition-actions .reader-link { display: inline-flex; align-items: center; gap: .45rem; white-space: nowrap; min-height: 2rem }
+html:not(.js) .reader-link { display: none }
+@media (pointer:coarse) {
+  .edition-actions .reader-link { min-height: 2.5rem }
+}
+.register-scans { margin-bottom: .8rem }
+.register-scans a { white-space: nowrap }
+.aliases, .source-type { color: var(--secondary) }

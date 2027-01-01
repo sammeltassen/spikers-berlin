@@ -1,32 +1,77 @@
 ---
 layout: default
 ---
-<section class="post">
-  <div>
-    <div class="post__header section-padding--double">
-      <div class="grid-small">
-        <h2>{{ page.title | escape }}</h2>
-        
-        <div class="post__date">{{ page.author }}</div>
-        {% include languages.html %}
-      </div>
-    </div>
-
+{% assign labels = site.data.edition_labels[page.lang] %}
+{% assign evidence = labels.source %}
+{% if page.plate_id %}{% assign evidence = labels.metadata %}{% endif %}
+{% capture controls %}{% include languages.html %}{% endcapture %}
+{% capture tools %}
+  {% if page.plate_id %}
+    {% assign home = '/?view=list' %}
+    {% if page.lang == 'de' %}{% assign home = home | append: '&lang=de' %}{% endif %}
+    {% assign home = home | append: '#plate-' | append: page.plate_id %}
+    {% include sammeltassen/record-tools.html index=home label="All plates" position=page.position total=site.posts.size previous=page.previous_view next=page.next_view controls=controls %}
+  {% else %}
+    {% include sammeltassen/record-tools.html controls=controls %}
+  {% endif %}
+{% endcapture %}
+{% capture outline %}
+  {% if page.plate_id %}
+    <a href="#heading">Plate</a>
+    <a href="#text">{% if page.lang == 'de' %}Text{% else %}Translation{% endif %}</a>
+  {% else %}
+    <a href="#heading">Overview</a>
+    {{ content | guide_outline }}
+  {% endif %}
+  {% if content contains 'class="footnotes"' and page.source_canvases %}
+    <a href="#notes">{% if page.lang == 'de' %}Anmerkungen{% else %}Notes{% endif %}</a>
+  {% endif %}
+  {% if page.source_canvases %}<a href="#evidence">{{ evidence }}</a>{% endif %}
+  {% if page.plate_id %}<a href="#related">{% if page.lang == 'de' %}Weitere Ansichten{% else %}Related views{% endif %}</a>{% endif %}
+{% endcapture %}
+<div class="se-reader">
+  {% include sammeltassen/contents.html tools=tools outline=outline %}
+  <article class="se-body{% if page.plate_id %} se-record{% endif %}">
+    <header id="heading">
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+      {% if page.author and page.plate_id == nil %}<p class="byline">{{ page.author | escape }}</p>{% endif %}
+    </header>
     {% if page.image %}
-      <div class="post__img">
-        <div>
-          <figure class="absolute-bg" style="background-image: url('{{ page.image }}');"></figure>
-        </div>
-      </div>
+    {% assign caption = page.plate_caption | escape | edition_links %}
+    {% assign alt = caption | strip_html %}
+    <figure class="facsimile">
+      {% if page.plate_id %}
+        {% assign number = page.plate_id | slice: 0, 2 | plus: 0 %}
+        {% assign sheet = site.data.sheets[number] %}
+        {% assign plate = sheet.plates[page.plate_id] %}
+        {% assign scan = number | plus: 1 %}
+        {% assign original = '/assets/images/sheets/' | append: sheet.id | append: '.jpg' %}
+        {% assign width = plate.region[2] %}
+        {% assign height = plate.region[3] %}
+        {% if sheet.turn == 'right' %}
+          {% assign width = plate.region[3] %}
+          {% assign height = plate.region[2] %}
+        {% endif %}
+        {% include sammeltassen/viewer.html image=page.image title=page.title alt=alt
+           original=original manifest="/assets/images/sheets/manifest.json" scan=scan region=plate.region turn=sheet.turn
+           width=width height=height %}
+      {% else %}
+        {% include sammeltassen/viewer.html image=page.image title=page.title alt=alt %}
+      {% endif %}
+      <figcaption>{{ caption }}{% if page.artist %} · {{ page.artist | edition_links }}{% endif %}</figcaption>
+    </figure>
     {% endif %}
-
-    <div class="post__content section-padding">
-      <div class="grid">
-        <div id="markdown">
-          {{content}}
-          {% include edition-source.html %}
-        </div>
-      </div>
+    <div class="transcription" id="text">
+      {% assign footnote_style = page.footnote_style | default: 'original' %}
+      {{ content | edition_footnotes: footnote_style, page.lang | replace: 'class="footnotes"', 'class="footnotes" id="notes"' }}
     </div>
-  </div>
-</section>
+    {% if page.source_canvases %}
+    <section id="evidence">
+      <h2 id="evidence-heading">{{ evidence }}</h2>
+      {% include edition-source.html %}
+    </section>
+    {% endif %}
+    {% if page.plate_id %}{% include related.html %}{% endif %}
+  </article>
+</div>

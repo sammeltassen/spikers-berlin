@@ -1,6 +1,6 @@
 {% if page.de_url %}
-  <nav class="edition-languages" aria-label="{% if page.lang == 'de' %}Sprache{% else %}Language{% endif %}">
-    <a lang="de" hreflang="de" href="{{ page.de_url | relative_url }}"{% if page.lang == 'de' %} aria-current="page"{% endif %}>Deutsch</a>
-    <a lang="en" hreflang="en" href="{{ page.en_url | relative_url }}"{% if page.lang == 'en' %} aria-current="page"{% endif %}>English</a>
+  <nav class="versions languages" aria-label="Plate language">
+    <a href="{{ page.en_url | relative_url }}" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>English</a>
+    <a href="{{ page.de_url | relative_url }}" hreflang="de"{% if page.lang == 'de' %} aria-current="page"{% endif %}>German</a>
   </nav>
 {% endif %}

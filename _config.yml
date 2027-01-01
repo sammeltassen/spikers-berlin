@@ -1,67 +1,25 @@
-# Site/SEO settings
-email: jules.schoonman@gmail.com
-baseurl: ""
-permalink: /:title/
-google_analytics: 
-
-name: Samuel Heinrich Spiker
-title: Spiker's Berlin
-description: >
-  Digital edition of Samuel Spiker's 1833 Berlin und seine Umgebungen im neunzehnten Jahrhundert
+title: Spiker’s Berlin
+description: The engraved views of Samuel Heinrich Spiker’s 1833 guide to Berlin and its surroundings, with the German text and English translation.
 url: https://www.spikers-berlin.org
-twitter_username: sammeltassen
-default_img: /assets/images/spiker-thumbs/02a.jpg
-social:
-  - name: twitter
-    url: https://twitter.com/sammeltassen
-  - name: github
-    url: https://github.com/sammeltassen
+baseurl: ""
+lang: en
+email: jules.schoonman@gmail.com
+permalink: /:title/
+theme: sammeltassen-editions
+kramdown:
+  input: EditionsGFM
+paper: rose
+stylesheet: /assets/edition.css
+back_to_top: Back to top
+navigation:
+  - { title: Plates, path: /, translations: { de: "/?lang=de" }, layout: post }
+  - { title: Essay, path: /essay/ }
+  - { title: Sources, path: /sources/, translations: { de: "/sources/?lang=de" } }
+  - { title: About, path: /about/ }
 
-# Contact settings
-contact_img: 
-formcarry: 
-
-# Disqus settings
-disqus: 
-
-# MailChimp settings
-mailchimp_action: 
-mailchimp_input: 
-
-# Author settings
-author:
-  - name: Samuel Heinrich Spiker
-    bio: 
-    url: https://de.wikipedia.org/wiki/Samuel_Heinrich_Spiker
-
-# Pagination settings
-pagination:
-  enabled: true
-  debug: false
-  per_page: 12
-  permalink: '/page/:num/'
-  title: ':title'
-  limit: 0
-  sort_field: 'date'
-  sort_reverse: false
-autopages:
-  enabled: true
-  categories:
-    enabled: false
-  collections:
-    enabled: false
-  tags:
-    layouts: 
-      - 'tag.html'
-    title: 'Tag'
-    permalink: '/tag/:tag'
-    slugify:
-      mode: raw
-      cased: true
-
-# Build settings
-markdown: kramdown
 collections:
+  registers:
+    output: false
   translations:
     output: true
     permalink: /en/:path/
@@ -69,30 +27,26 @@ collections:
     output: true
     permalink: /entities/:name/
 defaults:
-  - scope:
-      path: ""
-      type: entities
-    values:
-      layout: entity
-      lang: de
-plugins:
-  - jekyll-paginate-v2
-  - jekyll-sitemap
-  - jekyll-email-protect
-compress_html:
-  clippings: all
-  comments: all
-  startings: [html, head, body]
+  - scope: {path: "", type: entities}
+    values: {layout: entity, lang: de}
 exclude:
+  - _site
+  - _site-editions
+  - _source_data
+  - vendor
+  - scripts
+  - tools
   - node_modules
-  - .DS_Store
-  - barber.jpg
   - Gemfile
   - Gemfile.lock
   - gulpfile.js
   - package.json
   - package-lock.json
   - netlify.toml
-  - tools
-  - assets/pdf/15818591.pdf
   - README.md
+  - style-guide.html
+  - subscribe.html
+  - assets/css
+  - assets/js
+  - assets/pdf/15818591.pdf
+  - assets/images/favicon.ico

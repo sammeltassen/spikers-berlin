@@ -1,4 +1,6 @@
-<figure class="image">
-  <img src="{{ include.url }}" alt="{{ include.description }}">
-  <figcaption>{{ include.description | markdownify }}</figcaption>
+{% assign caption = include.description | markdownify %}
+{% assign label = caption | strip_html | strip | split: 'Source:' | first | strip %}
+<figure class="facsimile">
+  {% include sammeltassen/viewer.html image=include.url title=label alt=label original=include.original manifest=include.manifest %}
+  <figcaption>{{ caption }}</figcaption>
 </figure>

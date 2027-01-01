@@ -1,0 +1,8 @@
+<section id="related">
+  <h2>{% if page.lang == 'de' %}Weitere Ansichten{% else %}Related views{% endif %}</h2>
+  <div class="related">
+  {% for view in page.related_views %}
+    <a href="{{ view.url | relative_url }}"><img loading="lazy" src="{{ view.thumb | relative_url }}" width="720" height="480" alt="">{{ view.title | escape }}</a>
+  {% endfor %}
+  </div>
+</section>

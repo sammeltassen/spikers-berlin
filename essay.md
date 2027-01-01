@@ -2,19 +2,14 @@
 layout: page
 title: Views from Samuel Spiker’s 1833 Guide to Berlin
 author: Jules Schoonman
+footnote_style: plain
 image: 
 ---
-
-## Table of Contents
-{:.no_toc}
-
-* TOC
-{:toc}
 
 ## Introduction
 In 1833, George Gropius published one of the first illustrated guides to Berlin, entitled _Berlin und seine Umgebungen im neunzehnten Jahrhundert_ (_Berlin and its environs in the nineteenth century_). The guide, written by the journalist, travel writer and librarian Samuel Heinrich Spiker, is a consolidation of the urban transformations of the decades following the Napoleonic Wars. The engravings in the guide reflect the changing experience of urban space and have set a standard for the visual representation of the city to date.
 
-{% include image.html url="/assets/images/essay/titelblatt.jpg" description="Title page of _Berlin und seine Umgebungen im neunzehnten Jahrhundert_. Source: _Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Kartenabteilung, Inv. Nr. Kart. Y 44237_." %}
+{% include image.html url="/assets/images/essay/titelblatt.jpg" original="/assets/images/sheets/00.jpg" manifest="/assets/images/sheets/manifest.json" description="Title page of _Berlin und seine Umgebungen im neunzehnten Jahrhundert_. Source: _Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Kartenabteilung, Inv. Nr. Kart. Y 44237_." %}
 
 This essay places Spiker’s guide against the backdrop of the larger transformations of Berlin’s city centre in the early nineteenth century. The protagonist is the architect and painter Karl Friedrich Schinkel, whose designs are omnipresent throughout the work. The following three aspects are elucidated: the rejection of baroque town planning in favour of classicist aesthetics, the emerging urban presence of the bourgeoisie and, finally, the representation of the city in the early mass media of pano- and dioramas. The use of oblique views, the portrayal of pedestrians and the fragmentary depictions of buildings each represent the social and political transformations of the decades preceding the guide’s publication. Each of the aspects are first introduced and subsequently related to Spiker’s guide in more detail.
 
